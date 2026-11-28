@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 494" width="560" height="494" role="img" font-family='system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif'>
 <title>Docs pull requests merged into Ceph main</title>
-<desc>Top 10 authors by merged PRs that changed doc/, January 1 to November 27, 2026 (two tied for tenth). Ville Ojamo (bluikko): 96; Emmanuel Ameh (eameh-LF): 79; Anthony D&#x27;Atri (anthonyeleven): 52; Patrick Donnelly (batrick): 29; Matthew Heler (mheler): 19; Kefu Chai (tchaikov): 17; Shweta Bhosale (ShwetaBhosale1): 14; John Mulligan (phlogistonjohn): 12; Kotresh HR (kotreshhr): 9; Alex Ainscow (aainscow): 8; Gabriel Benhanokh (benhanokh): 8.</desc>
+<desc>Top 10 authors by merged PRs that changed doc/, January 1 to November 28, 2026 (2 tied for tenth). Ville Ojamo (bluikko): 96; Emmanuel Ameh (eameh-LF): 79; Anthony D&#x27;Atri (anthonyeleven): 52; Patrick Donnelly (batrick): 29; Matthew Heler (mheler): 19; Kefu Chai (tchaikov): 17; Shweta Bhosale (ShwetaBhosale1): 14; John Mulligan (phlogistonjohn): 12; Kotresh HR (kotreshhr): 9; Alex Ainscow (aainscow): 8; Gabriel Benhanokh (benhanokh): 8.</desc>
 <rect width="560" height="494" fill="#ffffff"/>
 <text x="16" y="32" font-size="19" font-weight="600" fill="#0b0b0b">Docs pull requests merged into Ceph main</text>
 <text x="16" y="56" font-size="14" fill="#52514e">Top 10 authors by merged PRs that changed doc/</text>
-<text x="16" y="76" font-size="14" fill="#52514e">January 1 to November 27, 2026 (two tied for tenth)</text>
+<text x="16" y="76" font-size="14" fill="#52514e">January 1 to November 28, 2026 (2 tied for tenth)</text>
 <text x="156" y="122.0" font-size="14" text-anchor="end" fill="#0b0b0b">Ville Ojamo</text>
 <path d="M168,107.0h318.0a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-318.0z" fill="#2a78d6"/>
 <text x="498.0" y="122.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">96</text>

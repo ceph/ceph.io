@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 460" width="560" height="460" role="img" font-family='system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif'>
 <title>Docs lines changed in Ceph main</title>
-<desc>Top 10 authors by lines added plus removed under doc/, January 1 to November 27, 2026. Emmanuel Ameh (eameh-LF): 19,262; Alex Ainscow (aainscow): 10,884; Ville Ojamo (bluikko): 10,784; Anthony D&#x27;Atri (anthonyeleven): 4,419; Kotresh HR (kotreshhr): 1,515; Willem Jan Withagen (wjwithagen): 1,508; Patrick Donnelly (batrick): 1,251; Matthew Heler (mheler): 1,218; Yuval Lifshitz (yuvalif): 1,098; Shweta Bhosale (ShwetaBhosale1): 1,060.</desc>
+<desc>Top 10 authors by lines added plus removed under doc/, January 1 to November 28, 2026. Emmanuel Ameh (eameh-LF): 19,262; Alex Ainscow (aainscow): 10,884; Ville Ojamo (bluikko): 10,784; Anthony D&#x27;Atri (anthonyeleven): 4,419; Kotresh HR (kotreshhr): 1,515; Willem Jan Withagen (wjwithagen): 1,508; Patrick Donnelly (batrick): 1,251; Matthew Heler (mheler): 1,218; Yuval Lifshitz (yuvalif): 1,098; Shweta Bhosale (ShwetaBhosale1): 1,060.</desc>
 <rect width="560" height="460" fill="#ffffff"/>
 <text x="16" y="32" font-size="19" font-weight="600" fill="#0b0b0b">Docs lines changed in Ceph main</text>
 <text x="16" y="56" font-size="14" fill="#52514e">Top 10 authors by lines added plus removed under doc/</text>
-<text x="16" y="76" font-size="14" fill="#52514e">January 1 to November 27, 2026</text>
+<text x="16" y="76" font-size="14" fill="#52514e">January 1 to November 28, 2026</text>
 <text x="156" y="122.0" font-size="14" text-anchor="end" fill="#0b0b0b">Emmanuel Ameh</text>
 <path d="M168,107.0h318.0a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-318.0z" fill="#2a78d6"/>
 <text x="498.0" y="122.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">19,262</text>

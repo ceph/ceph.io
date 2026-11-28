@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 460" width="560" height="460" role="img" font-family='system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif'>
+<title>Developer docs lines changed in Ceph main</title>
+<desc>Top 10 authors by lines added plus removed under doc/dev/, January 1 to November 28, 2026. Alex Ainscow (aainscow): 7,845; Matan Breizman (Matan-B): 1,015; Matty Williams (MattyWilliams22): 920; Patrick Donnelly (batrick): 658; David Galloway (djgalloway): 492; Zhang Song (zhscn): 333; Venky Shankar (vshankar): 263; Naveen Naidu (Naveenaidu): 252; Ville Ojamo (bluikko): 232; Bill Scales (bill-scales): 209.</desc>
+<rect width="560" height="460" fill="#ffffff"/>
+<text x="16" y="32" font-size="19" font-weight="600" fill="#0b0b0b">Developer docs lines changed in Ceph main</text>
+<text x="16" y="56" font-size="14" fill="#52514e">Top 10 authors by lines added plus removed under doc/dev/</text>
+<text x="16" y="76" font-size="14" fill="#52514e">January 1 to November 28, 2026</text>
+<text x="156" y="122.0" font-size="14" text-anchor="end" fill="#0b0b0b">Alex Ainscow</text>
+<path d="M168,107.0h318.0a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-318.0z" fill="#2a78d6"/>
+<text x="498.0" y="122.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">7,845</text>
+<text x="156" y="156.0" font-size="14" text-anchor="end" fill="#0b0b0b">Matan Breizman</text>
+<path d="M168,141.0h37.7a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-37.7z" fill="#2a78d6"/>
+<text x="217.7" y="156.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">1,015</text>
+<text x="156" y="190.0" font-size="14" text-anchor="end" fill="#0b0b0b">Matty Williams</text>
+<path d="M168,175.0h33.8a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-33.8z" fill="#2a78d6"/>
+<text x="213.8" y="190.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">920</text>
+<text x="156" y="224.0" font-size="14" text-anchor="end" fill="#0b0b0b">Patrick Donnelly</text>
+<path d="M168,209.0h23.0a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-23.0z" fill="#2a78d6"/>
+<text x="203.0" y="224.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">658</text>
+<text x="156" y="258.0" font-size="14" text-anchor="end" fill="#0b0b0b">David Galloway</text>
+<path d="M168,243.0h16.2a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-16.2z" fill="#2a78d6"/>
+<text x="196.2" y="258.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">492</text>
+<text x="156" y="292.0" font-size="14" text-anchor="end" fill="#0b0b0b">Zhang Song</text>
+<path d="M168,277.0h9.7a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-9.7z" fill="#2a78d6"/>
+<text x="189.7" y="292.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">333</text>
+<text x="156" y="326.0" font-size="14" text-anchor="end" fill="#0b0b0b">Venky Shankar</text>
+<path d="M168,311.0h6.8a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-6.8z" fill="#2a78d6"/>
+<text x="186.8" y="326.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">263</text>
+<text x="156" y="360.0" font-size="14" text-anchor="end" fill="#0b0b0b">Naveen Naidu</text>
+<path d="M168,345.0h6.3a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-6.3z" fill="#2a78d6"/>
+<text x="186.3" y="360.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">252</text>
+<text x="156" y="394.0" font-size="14" text-anchor="end" fill="#0b0b0b">Ville Ojamo</text>
+<path d="M168,379.0h5.5a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-5.5z" fill="#2a78d6"/>
+<text x="185.5" y="394.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">232</text>
+<text x="156" y="428.0" font-size="14" text-anchor="end" fill="#0b0b0b">Bill Scales</text>
+<path d="M168,413.0h4.6a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-4.6z" fill="#2a78d6"/>
+<text x="184.6" y="428.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">209</text>
+<line x1="168" y1="104" x2="168" y2="436" stroke="#c3c2b7" stroke-width="1"/>
+</svg>
