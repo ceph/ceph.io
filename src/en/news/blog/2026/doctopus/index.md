@@ -71,11 +71,15 @@ changed at least one line under `doc/`, not counting release notes,
 changelogs, and SVG images, and its lines are the lines it added plus the
 lines it removed there. The developer guide and design documents live
 under `doc/dev/`, so the line counts are also split between `doc/dev/`
-and the rest of `doc/`. Here are the top ten by each measure.
+and the rest of `doc/`. Another line count leaves out diagrams: the
+ditaa, Graphviz, and Mermaid blocks in the pages. Here are the top ten by
+each measure.
 
 ![Bar chart of the top docs contributors by merged PRs that changed doc/ in 2026, through November 28: Ville Ojamo 96, Emmanuel Ameh 79, Anthony D'Atri 52, Patrick Donnelly 29, Matthew Heler 19, Kefu Chai 17, Shweta Bhosale 14, John Mulligan 12, Kotresh HR 9, and Alex Ainscow and Gabriel Benhanokh tied at 8.](images/top-docs-prs.svg)
 
 ![Bar chart of the top docs contributors by lines added plus removed under doc/ in 2026, through November 28: Emmanuel Ameh 19,262, Alex Ainscow 10,884, Ville Ojamo 10,784, Anthony D'Atri 4,419, Kotresh HR 1,515, Willem Jan Withagen 1,508, Patrick Donnelly 1,251, Matthew Heler 1,218, Yuval Lifshitz 1,098, and Shweta Bhosale 1,060.](images/top-docs-lines.svg)
+
+![Bar chart of the top docs contributors by lines added plus removed under doc/, not counting diagrams, in 2026, through November 28: Emmanuel Ameh 17,881, Ville Ojamo 10,772, Alex Ainscow 10,598, Anthony D'Atri 4,404, Kotresh HR 1,515, Willem Jan Withagen 1,489, Patrick Donnelly 1,249, Matthew Heler 1,218, Yuval Lifshitz 1,098, and Shweta Bhosale 1,060.](images/top-docs-lines-nodiag.svg)
 
 ![Bar chart of the top docs contributors by lines added plus removed under doc/, not counting doc/dev/, in 2026, through November 28: Emmanuel Ameh 19,258, Ville Ojamo 10,552, Anthony D'Atri 4,361, Alex Ainscow 3,039, Kotresh HR 1,328, Willem Jan Withagen 1,308, Matthew Heler 1,215, Yuval Lifshitz 1,098, Shweta Bhosale 999, and Ondřej Kukla 888.](images/top-docs-lines-user.svg)
 
@@ -83,34 +87,42 @@ and the rest of `doc/`. Here are the top ten by each measure.
 
 The same numbers, for everyone in any of those top tens:
 
-| Contributor | GitHub | PRs merged | All lines | Outside doc/dev/ | In doc/dev/ |
-| --- | --- | ---: | ---: | ---: | ---: |
-| Ville Ojamo | [bluikko](https://github.com/bluikko) | 96 | 10,784 | 10,552 | 232 |
-| Emmanuel Ameh | [eameh-LF](https://github.com/eameh-LF) | 79 | 19,262 | 19,258 | 4 |
-| Anthony D'Atri | [anthonyeleven](https://github.com/anthonyeleven) | 52 | 4,419 | 4,361 | 58 |
-| Patrick Donnelly | [batrick](https://github.com/batrick) | 29 | 1,251 | 593 | 658 |
-| Matthew Heler | [mheler](https://github.com/mheler) | 19 | 1,218 | 1,215 | 3 |
-| Kefu Chai | [tchaikov](https://github.com/tchaikov) | 17 | 798 | 751 | 47 |
-| Shweta Bhosale | [ShwetaBhosale1](https://github.com/ShwetaBhosale1) | 14 | 1,060 | 999 | 61 |
-| John Mulligan | [phlogistonjohn](https://github.com/phlogistonjohn) | 12 | 475 | 475 | 0 |
-| Kotresh HR | [kotreshhr](https://github.com/kotreshhr) | 9 | 1,515 | 1,328 | 187 |
-| Alex Ainscow | [aainscow](https://github.com/aainscow) | 8 | 10,884 | 3,039 | 7,845 |
-| Gabriel Benhanokh | [benhanokh](https://github.com/benhanokh) | 8 | 381 | 381 | 0 |
-| Yuval Lifshitz | [yuvalif](https://github.com/yuvalif) | 7 | 1,098 | 1,098 | 0 |
-| David Galloway | [djgalloway](https://github.com/djgalloway) | 7 | 519 | 27 | 492 |
-| Matan Breizman | [Matan-B](https://github.com/Matan-B) | 3 | 1,027 | 12 | 1,015 |
-| Matty Williams | [MattyWilliams22](https://github.com/MattyWilliams22) | 2 | 949 | 29 | 920 |
-| Ondřej Kukla | [kuklaondrej](https://github.com/kuklaondrej) | 2 | 888 | 888 | 0 |
-| Zhang Song | [zhscn](https://github.com/zhscn) | 2 | 333 | 0 | 333 |
-| Willem Jan Withagen | [wjwithagen](https://github.com/wjwithagen) | 1 | 1,508 | 1,308 | 200 |
-| Venky Shankar | [vshankar](https://github.com/vshankar) | 1 | 263 | 0 | 263 |
-| Naveen Naidu | [Naveenaidu](https://github.com/Naveenaidu) | 1 | 252 | 0 | 252 |
-| Bill Scales | [bill-scales](https://github.com/bill-scales) | 1 | 209 | 0 | 209 |
+| Contributor | GitHub | PRs merged | All lines | Without diagrams | Outside doc/dev/ | In doc/dev/ |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| Ville Ojamo | [bluikko](https://github.com/bluikko) | 96 | 10,784 | 10,772 | 10,552 | 232 |
+| Emmanuel Ameh | [eameh-LF](https://github.com/eameh-LF) | 79 | 19,262 | 17,881 | 19,258 | 4 |
+| Anthony D'Atri | [anthonyeleven](https://github.com/anthonyeleven) | 52 | 4,419 | 4,404 | 4,361 | 58 |
+| Patrick Donnelly | [batrick](https://github.com/batrick) | 29 | 1,251 | 1,249 | 593 | 658 |
+| Matthew Heler | [mheler](https://github.com/mheler) | 19 | 1,218 | 1,218 | 1,215 | 3 |
+| Kefu Chai | [tchaikov](https://github.com/tchaikov) | 17 | 798 | 798 | 751 | 47 |
+| Shweta Bhosale | [ShwetaBhosale1](https://github.com/ShwetaBhosale1) | 14 | 1,060 | 1,060 | 999 | 61 |
+| John Mulligan | [phlogistonjohn](https://github.com/phlogistonjohn) | 12 | 475 | 475 | 475 | 0 |
+| Kotresh HR | [kotreshhr](https://github.com/kotreshhr) | 9 | 1,515 | 1,515 | 1,328 | 187 |
+| Alex Ainscow | [aainscow](https://github.com/aainscow) | 8 | 10,884 | 10,598 | 3,039 | 7,845 |
+| Gabriel Benhanokh | [benhanokh](https://github.com/benhanokh) | 8 | 381 | 381 | 381 | 0 |
+| Yuval Lifshitz | [yuvalif](https://github.com/yuvalif) | 7 | 1,098 | 1,098 | 1,098 | 0 |
+| David Galloway | [djgalloway](https://github.com/djgalloway) | 7 | 519 | 519 | 27 | 492 |
+| Matan Breizman | [Matan-B](https://github.com/Matan-B) | 3 | 1,027 | 1,027 | 12 | 1,015 |
+| Matty Williams | [MattyWilliams22](https://github.com/MattyWilliams22) | 2 | 949 | 847 | 29 | 920 |
+| Ondřej Kukla | [kuklaondrej](https://github.com/kuklaondrej) | 2 | 888 | 888 | 888 | 0 |
+| Zhang Song | [zhscn](https://github.com/zhscn) | 2 | 333 | 333 | 0 | 333 |
+| Willem Jan Withagen | [wjwithagen](https://github.com/wjwithagen) | 1 | 1,508 | 1,489 | 1,308 | 200 |
+| Venky Shankar | [vshankar](https://github.com/vshankar) | 1 | 263 | 263 | 0 | 263 |
+| Naveen Naidu | [Naveenaidu](https://github.com/Naveenaidu) | 1 | 252 | 252 | 0 | 252 |
+| Bill Scales | [bill-scales](https://github.com/bill-scales) | 1 | 209 | 209 | 0 | 209 |
 
 The two measures tell different stories. Line counts favor big rewrites
 and new design documents. PR counts favor the steady work of making one
 page better at a time. Both matter, and neither one counts reviews,
 which shape the docs as much as the words do.
+
+Docs fixes reach the people running a release only when they're
+backported to its branch. From January 1 through November 28, 179
+backport PRs that changed the docs merged into the release branches,
+from 45 authors: 56 into Umbrella, 66 into Tentacle, 52 into Squid, 4
+into Reef, and 1 into Quincy.
+
+![Bar chart of the top docs contributors by merged backport PRs that changed doc/ in 2026, through November 28: Anthony D'Atri 24, Matthew Heler 18, Patrick Donnelly 16, Ville Ojamo 13, Sridhar Seshasayee 10, Nitzan Mordechai 8, Laura Flores 7, Ramin Najjarbashi 6, and Casey Bodley and Ilya Dryomov tied at 5.](images/top-docs-backports.svg)
 
 
 ## Slicing the pie
