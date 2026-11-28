@@ -157,8 +157,10 @@ The walk and Anthony's other docs work this year add up to:
   applied, or it duplicated another. 73 more have a fix merged or in
   review.
 
-Those open PRs need reviewers. If one touches a part of Ceph you know,
-please take a look.
+Those open PRs need reviewers, and so do many others. Here are
+[all open PRs with the documentation label](https://github.com/ceph/ceph/pulls?q=is%3Apr+is%3Aopen+label%3Adocumentation),
+and [the ones still waiting for an approval](https://github.com/ceph/ceph/pulls?q=is%3Apr+is%3Aopen+label%3Adocumentation+draft%3Afalse+review%3Arequired).
+If one touches a part of Ceph you know, please take a look.
 
 
 ## Join in
