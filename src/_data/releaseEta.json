@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T05:29+00:00",
+  "generated": "2026-12-04T05:23+00:00",
   "models": {
     "tag_to_announce": {
       "n": 8,
@@ -64,9 +64,9 @@
       "actual_eol": null,
       "evidence": [
         "Next point release is scheduled 8 weeks after v19.2.7; in practice squid releases have been 63 days apart (middle half 48\u2013121)",
-        "GitHub milestone v19.2.8: 132/141 PRs merged (9 still open)",
+        "GitHub milestone v19.2.8: 139/152 PRs merged (13 still open)",
         "The v19.2.8 merge window opened 2026-10-14 (community calendar)",
-        "368 commits on the squid branch since v19.2.7",
+        "389 commits on the squid branch since v19.2.7",
         "releases.yml lists target EOL 2026-12-02; the two-major policy puts it after Umbrella GA instead"
       ],
       "links": [
@@ -83,18 +83,18 @@
       "stage": "backports",
       "eta": {
         "basis": "8-week cadence",
-        "likely": "2026-12-14",
-        "earliest": "2026-12-08",
+        "likely": "2026-12-15",
+        "earliest": "2026-12-09",
         "latest": "2027-02-10",
         "samples": 7
       },
-      "summary": "Squid 19.2.8 is collecting backports: most likely around 2026-12-14 (range 2026-12-08 \u2013 2027-02-10). Umbrella GA was 2026-10-28, so 19.2.8 is expected to be the last squid release and Squid goes EOL with it.",
+      "summary": "Squid 19.2.8 is collecting backports: most likely around 2026-12-15 (range 2026-12-09 \u2013 2027-02-10). Umbrella GA was 2026-10-28, so 19.2.8 is expected to be the last squid release and Squid goes EOL with it.",
       "eol": {
         "final_release": "19.2.8",
         "successor": "Umbrella",
-        "likely": "2026-12-14",
-        "earliest": "2026-12-14",
-        "latest": "2026-12-30",
+        "likely": "2026-12-15",
+        "earliest": "2026-12-15",
+        "latest": "2026-12-31",
         "far": false
       }
     },
