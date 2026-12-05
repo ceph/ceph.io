@@ -239,6 +239,7 @@ MicroCeph is an opinionated ceph orchestration tool which allows for single comm
    </td>
    <td><strong>Closing Remarks</strong>
   </tr>
+</table>
 
 
 Join the Ceph announcement list, or follow Ceph on social media for Ceph event
