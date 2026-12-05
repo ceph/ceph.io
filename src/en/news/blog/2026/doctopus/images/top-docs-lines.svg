@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 460" width="560" height="460" role="img" font-family='system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif'>
+<title>Docs lines changed in Ceph main</title>
+<desc>Top 10 authors by lines added plus removed under doc/, January 1 to November 28, 2026. Emmanuel Ameh (eameh-LF): 19,262; Alex Ainscow (aainscow): 10,884; Ville Ojamo (bluikko): 10,784; Anthony D&#x27;Atri (anthonyeleven): 4,419; Kotresh HR (kotreshhr): 1,515; Willem Jan Withagen (wjwithagen): 1,508; Patrick Donnelly (batrick): 1,251; Matthew Heler (mheler): 1,218; Yuval Lifshitz (yuvalif): 1,098; Shweta Bhosale (ShwetaBhosale1): 1,060.</desc>
+<rect width="560" height="460" fill="#ffffff"/>
+<text x="16" y="32" font-size="19" font-weight="600" fill="#0b0b0b">Docs lines changed in Ceph main</text>
+<text x="16" y="56" font-size="14" fill="#52514e">Top 10 authors by lines added plus removed under doc/</text>
+<text x="16" y="76" font-size="14" fill="#52514e">January 1 to November 28, 2026</text>
+<text x="156" y="122.0" font-size="14" text-anchor="end" fill="#0b0b0b">Emmanuel Ameh</text>
+<path d="M168,107.0h318.0a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-318.0z" fill="#2a78d6"/>
+<text x="498.0" y="122.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">19,262</text>
+<text x="156" y="156.0" font-size="14" text-anchor="end" fill="#0b0b0b">Alex Ainscow</text>
+<path d="M168,141.0h177.9a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-177.9z" fill="#2a78d6"/>
+<text x="357.9" y="156.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">10,884</text>
+<text x="156" y="190.0" font-size="14" text-anchor="end" fill="#0b0b0b">Ville Ojamo</text>
+<path d="M168,175.0h176.3a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-176.3z" fill="#2a78d6"/>
+<text x="356.3" y="190.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">10,784</text>
+<text x="156" y="224.0" font-size="14" text-anchor="end" fill="#0b0b0b">Anthony D&#x27;Atri</text>
+<path d="M168,209.0h69.9a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-69.9z" fill="#2a78d6"/>
+<text x="249.9" y="224.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">4,419</text>
+<text x="156" y="258.0" font-size="14" text-anchor="end" fill="#0b0b0b">Kotresh HR</text>
+<path d="M168,243.0h21.3a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-21.3z" fill="#2a78d6"/>
+<text x="201.3" y="258.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">1,515</text>
+<text x="156" y="292.0" font-size="14" text-anchor="end" fill="#0b0b0b">Willem Jan Withagen</text>
+<path d="M168,277.0h21.2a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-21.2z" fill="#2a78d6"/>
+<text x="201.2" y="292.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">1,508</text>
+<text x="156" y="326.0" font-size="14" text-anchor="end" fill="#0b0b0b">Patrick Donnelly</text>
+<path d="M168,311.0h16.9a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-16.9z" fill="#2a78d6"/>
+<text x="196.9" y="326.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">1,251</text>
+<text x="156" y="360.0" font-size="14" text-anchor="end" fill="#0b0b0b">Matthew Heler</text>
+<path d="M168,345.0h16.4a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-16.4z" fill="#2a78d6"/>
+<text x="196.4" y="360.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">1,218</text>
+<text x="156" y="394.0" font-size="14" text-anchor="end" fill="#0b0b0b">Yuval Lifshitz</text>
+<path d="M168,379.0h14.4a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-14.4z" fill="#2a78d6"/>
+<text x="194.4" y="394.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">1,098</text>
+<text x="156" y="428.0" font-size="14" text-anchor="end" fill="#0b0b0b">Shweta Bhosale</text>
+<path d="M168,413.0h13.7a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-13.7z" fill="#2a78d6"/>
+<text x="193.7" y="428.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">1,060</text>
+<line x1="168" y1="104" x2="168" y2="436" stroke="#c3c2b7" stroke-width="1"/>
+</svg>

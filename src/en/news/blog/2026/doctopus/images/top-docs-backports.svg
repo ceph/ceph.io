@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 484" width="560" height="484" role="img" font-family='system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif'>
+<title>Docs backport pull requests merged into Ceph release branches</title>
+<desc>Top 10 authors by merged backport PRs that changed doc/, January 1 to November 28, 2026. Anthony D&#x27;Atri (anthonyeleven): 24; Matthew Heler (mheler): 18; Patrick Donnelly (batrick): 16; Ville Ojamo (bluikko): 13; Sridhar Seshasayee (sseshasa): 10; Nitzan Mordechai (NitzanMordhai): 8; Laura Flores (ljflores): 7; Ramin Najjarbashi (RaminNietzsche): 6; Casey Bodley (cbodley): 5; Ilya Dryomov (idryomov): 5.</desc>
+<rect width="560" height="484" fill="#ffffff"/>
+<text x="16" y="32" font-size="19" font-weight="600" fill="#0b0b0b">Docs backport pull requests merged</text>
+<text x="16" y="56" font-size="19" font-weight="600" fill="#0b0b0b">into Ceph release branches</text>
+<text x="16" y="80" font-size="14" fill="#52514e">Top 10 authors by merged backport PRs that changed doc/</text>
+<text x="16" y="100" font-size="14" fill="#52514e">January 1 to November 28, 2026</text>
+<text x="156" y="146.0" font-size="14" text-anchor="end" fill="#0b0b0b">Anthony D&#x27;Atri</text>
+<path d="M168,131.0h318.0a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-318.0z" fill="#2a78d6"/>
+<text x="498.0" y="146.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">24</text>
+<text x="156" y="180.0" font-size="14" text-anchor="end" fill="#0b0b0b">Matthew Heler</text>
+<path d="M168,165.0h237.5a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-237.5z" fill="#2a78d6"/>
+<text x="417.5" y="180.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">18</text>
+<text x="156" y="214.0" font-size="14" text-anchor="end" fill="#0b0b0b">Patrick Donnelly</text>
+<path d="M168,199.0h210.7a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-210.7z" fill="#2a78d6"/>
+<text x="390.7" y="214.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">16</text>
+<text x="156" y="248.0" font-size="14" text-anchor="end" fill="#0b0b0b">Ville Ojamo</text>
+<path d="M168,233.0h170.4a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-170.4z" fill="#2a78d6"/>
+<text x="350.4" y="248.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">13</text>
+<text x="156" y="282.0" font-size="14" text-anchor="end" fill="#0b0b0b">Sridhar Seshasayee</text>
+<path d="M168,267.0h130.2a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-130.2z" fill="#2a78d6"/>
+<text x="310.2" y="282.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">10</text>
+<text x="156" y="316.0" font-size="14" text-anchor="end" fill="#0b0b0b">Nitzan Mordechai</text>
+<path d="M168,301.0h103.3a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-103.3z" fill="#2a78d6"/>
+<text x="283.3" y="316.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">8</text>
+<text x="156" y="350.0" font-size="14" text-anchor="end" fill="#0b0b0b">Laura Flores</text>
+<path d="M168,335.0h89.9a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-89.9z" fill="#2a78d6"/>
+<text x="269.9" y="350.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">7</text>
+<text x="156" y="384.0" font-size="14" text-anchor="end" fill="#0b0b0b">Ramin Najjarbashi</text>
+<path d="M168,369.0h76.5a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-76.5z" fill="#2a78d6"/>
+<text x="256.5" y="384.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">6</text>
+<text x="156" y="418.0" font-size="14" text-anchor="end" fill="#0b0b0b">Casey Bodley</text>
+<path d="M168,403.0h63.1a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-63.1z" fill="#2a78d6"/>
+<text x="243.1" y="418.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">5</text>
+<text x="156" y="452.0" font-size="14" text-anchor="end" fill="#0b0b0b">Ilya Dryomov</text>
+<path d="M168,437.0h63.1a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-63.1z" fill="#2a78d6"/>
+<text x="243.1" y="452.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">5</text>
+<line x1="168" y1="128" x2="168" y2="460" stroke="#c3c2b7" stroke-width="1"/>
+</svg>
