@@ -40,9 +40,9 @@ taken years. Martin has indicated they aren't stopping at the OSD. They are
 working on RDMA support across the board, a new version of the MDS, and a 
 variety of other improvements. Martin shared an early preview of their new MDS' 
 IO500 results with me, and they look very encouraging. I think they've got a 
-very good shot at being the first team using Ceph to beat my [IO500 10 Node 
-Challenge](https://io500.org/submissions/view/82) score of 57.17 from ISC20 6 
-years ago.
+very good shot at being the first team using Ceph to beat my
+[IO500 10 Node Challenge](https://io500.org/submissions/view/82) score of 57.17
+from ISC20 6 years ago.
 
 Just as AI is changing the world, so must we all change with it. I've spent the 
 last fifteen years as the performance lead for the Ceph project. A friend last 
@@ -151,8 +151,9 @@ The TuneD profile was set to "network-latency" for these tests.
 
 Initial testing of FlashStore focused on the original [preview 
 release](https://github.com/croit/ceph-rust/commit/0b67832372917236690deea7f1bc4
-97cc85d93c5) from November 10th, 2026. After performance testing and reports by 
-myself and others, croit released an 
+97cc85d93c5)
+from November 10th, 2026. After performance testing and reports by myself and 
+others, croit released an 
 [updated](https://github.com/croit/ceph-rust/commit/77f3aec62ac16022ab5d08ff2fa5
 939838d902db) version on December 1st with a number of performance improvements.
 
@@ -172,9 +173,9 @@ Classic/BlueStore or FlashStore OSDs. A single OSD was placed on each NVMe
 drive, however each OSD was assigned an 8 GiB memory target and RBD cache was 
 disabled. Across all tests, the RBD pool was configured with 3X replication. 
 Initially, 2048 PGs were used. For later tests, a larger pool with 8192 PGs was 
-configured. In [prior 
-testing](https://ceph.io/en/news/blog/2024/ceph-a-journey-to-1tibps/#a-note-pg-c
-ounts), BlueStore performed significantly faster in small random read tests 
+configured. In 
+[prior testing](https://ceph.io/en/news/blog/2024/ceph-a-journey-to-1tibps/#a-note-pg-counts), 
+BlueStore performed significantly faster in small random read tests 
 with higher PG counts and the initial version of FlashStore had a write 
 bottleneck that a higher PG count was hypothesized to improve.
 
@@ -221,8 +222,9 @@ all queue depths.
 
 Small random IO is where things got interesting. FlashStore showed an ability 
 to achieve significantly higher performance vs BlueStore (sometimes even higher 
-than croit's 50% claims), but it was highly variable across tests, and often 
-degraded as the per-client queue depth increased.
+than croit's [50% higher throughput](https://www.croit.io/solutions/flashstore-osd) 
+claims), but it was highly variable across tests, and often degraded as the
+per-client queue depth increased.
 
 After running many tests and diagnosing the code, it was discovered that one 
 store shard on one OSD core would often hit a transient refusal and switch into 
@@ -275,10 +277,10 @@ theoretical headroom. I'll discuss the actual CPU usage in the next section.
 
 ![](images/flashstore_latency_placement.png)
 
-The average latency looks exactly as you would expect based on [Little's 
-law](https://en.wikipedia.org/wiki/Little%27s_law) and corresponds to the IOPS 
-numbers we saw in the previous charts. Where things get interesting are in the 
-P99 tail latency results. Once cores are placed properly and SMT pairs are 
+The average latency looks exactly as you would expect based on 
+[Little's law](https://en.wikipedia.org/wiki/Little%27s_law) and corresponds to 
+the IOPS numbers we saw in the previous charts. Where things get interesting are 
+in the P99 tail latency results. Once cores are placed properly and SMT pairs are 
 eliminated, FlashStore showed over 15X lower tail latency than BlueStore on 
 random reads, with a P99 latency of less than 2ms. This is a phenomenal result 
 given that it simultaneously is doubling IOPS versus BlueStore. On the write 
@@ -379,5 +381,4 @@ croit to find answers to those questions.
 
 With that, I will sign off. Thank you for reading and stay tuned for what comes 
 next. As always, if you have any questions or would like to talk more about 
-Ceph performance, please feel free to [reach 
-out](mailto:mark.a.nelson@gmail.com).
+Ceph performance, please feel free to [reach out](mailto:mark.a.nelson@gmail.com).
