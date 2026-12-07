@@ -1,0 +1,145 @@
+#!/usr/bin/python3
+# Pin each croit-flashstore-osd to its own CPUs (IRQ-free ones first), then exec the real binary.
+# CBT: set  flashstore-osd_cmd: /usr/local/bin/flashstore-osd-wrap
+# Everything is read from the OSD command line CBT builds:
+#   cores : --set flashstore_cores=N          (default DEFAULT_CORES)
+#   slot  : --set flashstore_dev=...osd-device-S-flashstore   (default: --id % DEFAULT_PER_HOST)
+#   NIC   : --set flashstore_ip=ADDR/PREFIX -> the interface that holds ADDR (default DEFAULT_IF)
+# FLASHSTORE_WRAP_DRY=1 prints the chosen CPUs and exits (without recording a claim).
+# CPUs are claimed in /run/flashstore-osd-cpus.json under a lock, so no two live OSDs are ever given the same CPU.
+import json, os, re, subprocess, sys
+try:
+    import fcntl
+except ImportError:
+    fcntl = None
+DEFAULT_IF, DEFAULT_CORES, DEFAULT_PER_HOST = "ens3f1np1", 8, 6
+REAL = "/usr/local/bin/croit-flashstore-osd"
+STATE = os.environ.get("FLASHSTORE_WRAP_STATE", "/run/flashstore-osd-cpus.json")   # claims, so two OSDs never get the same CPU
+
+def cpulist(s):
+    out = []
+    for p in s.strip().split(','):
+        if p:
+            a, _, b = p.partition('-')
+            out += range(int(a), int(b or a) + 1)
+    return out
+
+def setting(args, key):
+    for i, a in enumerate(args):
+        if a == '--set' and i + 1 < len(args) and args[i + 1].startswith(key + '='):
+            return args[i + 1].split('=', 1)[1]
+        if a.startswith('--set=%s=' % key):
+            return a.split('=', 2)[2]
+    return None
+
+def parse_args(args):
+    osd = int(args[args.index('--id') + 1])
+    cores = int(setting(args, 'flashstore_cores') or DEFAULT_CORES)
+    m = re.search(r'osd-device-(\d+)-', setting(args, 'flashstore_dev') or '')
+    slot = int(m.group(1)) if m else osd % DEFAULT_PER_HOST
+    ip = (setting(args, 'flashstore_ip') or '').split('/')[0]
+    return osd, cores, slot, ip
+
+def iface_of(ip):
+    if ip:
+        try:
+            for line in subprocess.check_output(['ip', '-o', '-4', 'addr', 'show'], text=True).splitlines():
+                f = line.split()
+                if f[3].split('/')[0] == ip:
+                    return f[1]
+        except (OSError, subprocess.CalledProcessError, IndexError):
+            pass
+    return DEFAULT_IF
+
+def sib(c):
+    try:
+        return min(cpulist(open('/sys/devices/system/cpu/cpu%d/topology/thread_siblings_list' % c).read()))
+    except (OSError, ValueError):
+        return c
+
+def irq_cpus_of(iface):
+    cpus = set()
+    d = '/sys/class/net/%s/device/msi_irqs' % iface
+    for irq in (os.listdir(d) if os.path.isdir(d) else []):
+        for f in ('effective_affinity_list', 'smp_affinity_list'):
+            try:
+                cpus |= set(cpulist(open('/proc/irq/%s/%s' % (irq, f)).read()))
+                break
+            except (OSError, ValueError):
+                pass
+    return cpus
+
+def order_of(free, core_of):
+    first = {}
+    for c in free:
+        first.setdefault(core_of[c], c)
+    return sorted(free, key=lambda c: (c != first[core_of[c]], core_of[c], c))
+
+def alive(pid):
+    try:
+        return os.path.basename(open('/proc/%d/cmdline' % pid, 'rb').read().split(b'\0')[0]) == b'croit-flashstore-osd'
+    except (OSError, ValueError):
+        return False
+
+def claim(slot, osd, order, cores, write, core_of=None):
+    """Take `cores` CPUs of `order` that no other live OSD holds, preferring physical cores nobody holds (neither thread):
+    two busy-polling threads on one physical core run slower and were where every collapse started. The IRQ set can change
+    between OSD starts, so slicing by slot number alone could hand one CPU to two OSDs; a locked claim file cannot."""
+    lock = os.open(STATE + '.lock', os.O_CREAT | os.O_RDWR, 0o644)
+    try:
+        if fcntl:
+            fcntl.flock(lock, fcntl.LOCK_EX)
+        try:
+            st = json.load(open(STATE))
+        except (OSError, ValueError):
+            st = {}
+        taken = set()
+        for k, rec in list(st.items()):
+            if k == str(slot) or not alive(rec.get('pid', 0)):
+                st.pop(k)
+            else:
+                taken |= set(rec.get('cpus', []))
+        core_of = core_of or {}
+        used = {core_of.get(c, c) for c in taken}
+        mine = []
+        for c in order:                                    # pass 1: a whole physical core nobody holds
+            if len(mine) < cores and c not in taken and core_of.get(c, c) not in used:
+                mine.append(c)
+                used.add(core_of.get(c, c))
+        for c in order:                                    # pass 2: out of free cores, share one (last resort)
+            if len(mine) < cores and c not in taken and c not in mine:
+                mine.append(c)
+        if write and len(mine) == cores:
+            st[str(slot)] = {'pid': os.getpid(), 'osd': osd, 'cpus': sorted(mine)}
+            tmp = STATE + '.%d' % os.getpid()
+            json.dump(st, open(tmp, 'w'))
+            os.replace(tmp, STATE)
+        return mine
+    finally:
+        os.close(lock)
+
+def main():
+    args = sys.argv[1:]
+    if '--id' not in args:                      # e.g. --check, --version: no pinning
+        os.execv(REAL, [REAL] + args)
+    osd, cores, slot, ip = parse_args(args)
+    iface = iface_of(ip)
+    irq = irq_cpus_of(iface)
+    free = [c for c in sorted(os.sched_getaffinity(0)) if c not in irq]
+    try:
+        core_of = {c: sib(c) for c in free}
+        mine = claim(slot, osd, order_of(free, core_of), cores, write=not os.environ.get('FLASHSTORE_WRAP_DRY'), core_of=core_of)
+    except OSError as e:                         # no writable state dir: fall back to the plain slice
+        sys.stderr.write('flashstore-osd-wrap: no claim file (%s), using slot slice\n' % e)
+        mine = order_of(free, {c: sib(c) for c in free})[slot * cores:(slot + 1) * cores]
+    if len(mine) < cores:
+        sys.exit('flashstore-osd-wrap: only %d IRQ-free CPUs left for slot %d (need %d x %d)' % (len(free), slot, cores, slot + 1))
+    cpus = ','.join(str(c) for c in sorted(mine))
+    if os.environ.get('FLASHSTORE_WRAP_DRY'):
+        print('osd.%d slot %d cores %d nic %s -> cpus %s (irq cpus: %d, free: %d)' % (osd, slot, cores, iface, cpus, len(irq), len(free)))
+        sys.exit(0)
+    os.execv('/usr/bin/taskset', ['taskset', '-c', cpus, REAL] + args)
+
+if __name__ == '__main__':
+    main()
+
