@@ -150,12 +150,11 @@ setting the TuneD profile to either "latency-performance" or "network-latency".
 The TuneD profile was set to "network-latency" for these tests.
 
 Initial testing of FlashStore focused on the original [preview 
-release](https://github.com/croit/ceph-rust/commit/0b67832372917236690deea7f1bc4
-97cc85d93c5)
+release](https://github.com/croit/ceph-rust/commit/0b67832372917236690deea7f1bc497cc85d93c5)
 from November 10th, 2026. After performance testing and reports by myself and 
 others, croit released an 
-[updated](https://github.com/croit/ceph-rust/commit/77f3aec62ac16022ab5d08ff2fa5
-939838d902db) version on December 1st with a number of performance improvements.
+[updated](https://github.com/croit/ceph-rust/commit/77f3aec62ac16022ab5d08ff2fa5939838d902db)
+version on December 1st with a number of performance improvements.
 
 The updated FlashStore build (77f3aec) crashed or corrupted memory at startup 
 on these hosts. The cause was a heap overflow in its hardware check, which read 
