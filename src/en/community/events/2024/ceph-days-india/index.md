@@ -266,6 +266,7 @@ IBM
    </td>
    <td><strong>Closing Remarks</strong>
   </tr>
+</table>
 
 
 Join the Ceph announcement list, or follow Ceph on social media for Ceph event
