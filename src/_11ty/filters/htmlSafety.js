@@ -1,3 +1,16 @@
+const DEFAULT_SITE_ORIGIN = 'https://ceph.io';
+
+/**
+ * @returns {string}
+ */
+function getSiteOrigin() {
+  if (typeof globalThis !== 'undefined' && globalThis.location?.origin) {
+    return globalThis.location.origin;
+  }
+
+  return DEFAULT_SITE_ORIGIN;
+}
+
 /**
  * Decode common HTML character references so values can be escaped once.
  *
@@ -45,6 +58,19 @@ function escapeText(value) {
 }
 
 /**
+ * Escape a value for display without decoding HTML entities first.
+ *
+ * @param {unknown} value
+ * @returns {string}
+ */
+function escapeTextLiteral(value) {
+  return String(value ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;');
+}
+
+/**
  * Escape values inserted into double-quoted HTML attributes.
  *
  * @param {unknown} value
@@ -55,29 +81,60 @@ function escapeAttr(value) {
 }
 
 /**
- * Allow same-site paths or absolute http(s) URLs; block exotic schemes.
- *
  * @param {unknown} url
- * @returns {string}
+ * @returns {string | null}
  */
-function sanitizeUrl(url) {
-  const value = String(url ?? '').trim();
-  if (!value) return '#';
-
-  if (value.startsWith('/') && !value.startsWith('//')) {
-    return value;
+function normalizeUrlInput(url) {
+  const decoded = decodeHtmlEntities(String(url ?? ''));
+  if (/[\u0000-\u001F\u007F-\u009F]/.test(decoded)) {
+    return null;
   }
 
-  try {
-    const parsed = new URL(value);
-    if (parsed.protocol === 'http:' || parsed.protocol === 'https:') {
-      return value;
-    }
-  } catch (error) {
+  const value = decoded.trim();
+  if (!value) {
+    return null;
+  }
+
+  return value;
+}
+
+/**
+ * @param {URL} parsed
+ * @returns {string}
+ */
+function formatSameOriginUrl(parsed) {
+  return `${parsed.pathname}${parsed.search}${parsed.hash}`;
+}
+
+/**
+ * Allow same-origin paths or absolute same-origin http(s) URLs.
+ *
+ * @param {unknown} url
+ * @param {string} [siteOrigin]
+ * @returns {string}
+ */
+function sanitizeUrl(url, siteOrigin = getSiteOrigin()) {
+  const value = normalizeUrlInput(url);
+  if (value === null) {
     return '#';
   }
 
-  return '#';
+  try {
+    const resolved = new URL(value, siteOrigin);
+    const allowedOrigin = new URL(siteOrigin).origin;
+
+    if (resolved.protocol !== 'http:' && resolved.protocol !== 'https:') {
+      return '#';
+    }
+
+    if (resolved.origin !== allowedOrigin) {
+      return '#';
+    }
+
+    return formatSameOriginUrl(resolved);
+  } catch (error) {
+    return '#';
+  }
 }
 
 /**
@@ -104,17 +161,25 @@ function buildImageSrc(baseUrl, image) {
   }
 
   const path = String(image).trim();
+  const siteOrigin = getSiteOrigin();
+
   if (/^https?:\/\//i.test(path)) {
-    const absolute = sanitizeUrl(path);
+    const absolute = sanitizeUrl(path, siteOrigin);
     return absolute === '#' ? '' : absolute;
   }
 
-  const safeBase = sanitizeUrl(baseUrl);
+  const safeBase = sanitizeUrl(baseUrl, siteOrigin);
   if (safeBase === '#') {
     return '';
   }
 
-  return sanitizeUrl(`${safeBase}${path}`);
+  try {
+    const resolved = new URL(path, new URL(safeBase, siteOrigin));
+    const sanitized = sanitizeUrl(resolved.href, siteOrigin);
+    return sanitized === '#' ? '' : sanitized;
+  } catch (error) {
+    return '';
+  }
 }
 
 module.exports = {
@@ -122,6 +187,8 @@ module.exports = {
   decodeHtmlEntities,
   escapeAttr,
   escapeText,
+  escapeTextLiteral,
+  getSiteOrigin,
   isSafeImagePath,
   sanitizeUrl,
 };

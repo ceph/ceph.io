@@ -3,7 +3,7 @@ import articleCard from '../_11ty/shortcodes/ArticleCard.js';
 import translations from '../_data/i18n';
 import htmlSafety from '../_11ty/filters/htmlSafety.js';
 
-const { escapeText } = htmlSafety;
+const { escapeTextLiteral } = htmlSafety;
 
 const SearchOutput = {
   init: () => {
@@ -64,7 +64,7 @@ const SearchOutput = {
         blog_search_no_results[urlLocale] || 'No results for';
       const searchedForString =
         blog_searched_for[urlLocale] || 'You searched for';
-      const safeQuery = escapeText(query);
+      const safeQuery = escapeTextLiteral(query);
 
       if (!searchresultsContainer) return;
 
