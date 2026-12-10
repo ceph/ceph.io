@@ -82,14 +82,14 @@ const SearchOutput = {
         .map(({ author, content, date, image, title, url }) => {
           const restucturedData = {
             data: {
-              author,
+              author: escapeHtml(author ?? ''),
               date,
               image,
-              title,
+              title: escapeHtml(title ?? ''),
               locale: urlLocale,
             },
-            templateContent: content,
-            url,
+            templateContent: escapeHtml(content ?? ''),
+            url: escapeHtml(url ?? ''),
           };
 
           return `<li>${articleCard(restucturedData)}</li>`;
