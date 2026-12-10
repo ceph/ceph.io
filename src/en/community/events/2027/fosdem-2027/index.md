@@ -12,7 +12,7 @@ tags:
 
 ### Ceph at FOSDEM 2027
 
-<<a href="https://fosdem.org/2027/">FOSDEM </a>is a free, two-day gathering of open source developers in Brussels,
+<a href="https://fosdem.org/2027/">FOSDEM </a>is a free, two-day gathering of open source developers in Brussels,
 and Ceph has five talks on the program this year. If you run Ceph, build on
 it, or just care about where your data lives, this is a good weekend to be
 on campus.
