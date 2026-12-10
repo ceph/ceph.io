@@ -91,8 +91,8 @@ function normalizeUrlInput(url) {
   }
 
   const value = decoded.trim();
-  if (!value) {
-    return null;
+  if (!value || value === '#') {
+    return value === '#' ? '#' : null;
   }
 
   return value;
@@ -116,6 +116,10 @@ function formatSameOriginUrl(parsed) {
 function sanitizeUrl(url, siteOrigin = getSiteOrigin()) {
   const value = normalizeUrlInput(url);
   if (value === null) {
+    return '#';
+  }
+
+  if (value === '#') {
     return '#';
   }
 
