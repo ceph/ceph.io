@@ -1,15 +1,9 @@
 import lunr from 'lunr';
 import articleCard from '../_11ty/shortcodes/ArticleCard.js';
 import translations from '../_data/i18n';
+import htmlSafety from '../_11ty/filters/htmlSafety.js';
 
-function escapeHtml(value) {
-  return String(value)
-    .replace(/&/g, '&amp;')
-    .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;')
-    .replace(/"/g, '&quot;')
-    .replace(/'/g, '&#39;');
-}
+const { escapeText } = htmlSafety;
 
 const SearchOutput = {
   init: () => {
@@ -70,7 +64,7 @@ const SearchOutput = {
         blog_search_no_results[urlLocale] || 'No results for';
       const searchedForString =
         blog_searched_for[urlLocale] || 'You searched for';
-      const safeQuery = escapeHtml(query);
+      const safeQuery = escapeText(query);
 
       if (!searchresultsContainer) return;
 
@@ -82,14 +76,14 @@ const SearchOutput = {
         .map(({ author, content, date, image, title, url }) => {
           const restucturedData = {
             data: {
-              author: escapeHtml(author ?? ''),
+              author,
               date,
               image,
-              title: escapeHtml(title ?? ''),
+              title,
               locale: urlLocale,
             },
-            templateContent: escapeHtml(content ?? ''),
-            url: escapeHtml(url ?? ''),
+            templateContent: content,
+            url,
           };
 
           return `<li>${articleCard(restucturedData)}</li>`;

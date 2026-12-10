@@ -3,14 +3,26 @@ const formatDate = require(`${filtersDir}/formatDate.js`);
 const getSingleDigitFromDate = require(`${filtersDir}/getSingleDigitFromDate.js`);
 const cleanCardContent = require(`${filtersDir}/cleanCardContent.js`);
 const truncate = require(`${filtersDir}/truncate.js`);
+const {
+  buildImageSrc,
+  escapeAttr,
+  escapeText,
+  sanitizeUrl,
+} = require(`${filtersDir}/htmlSafety.js`);
 
 module.exports = ({ data = {}, templateContent, url } = {}, { label } = {}) => {
   const { author = '', date, image, title = '', locale = '' } = data;
-  const imageSrc = image
-    ? `${url}${image}`
-    : `/assets/bitmaps/photo-texture-0${getSingleDigitFromDate(date)}.jpg`;
+  const safeHref = sanitizeUrl(url);
+  const safeTitle = escapeText(title);
+  const safeAuthor = escapeText(author);
   const captionStrip = cleanCardContent(templateContent);
-  const caption = truncate(captionStrip);
+  const caption = escapeText(truncate(captionStrip));
+
+  const fallbackImage = `/assets/bitmaps/photo-texture-0${getSingleDigitFromDate(
+    date
+  )}.jpg`;
+  const builtImageSrc = image ? buildImageSrc(safeHref, image) : '';
+  const imageSrc = escapeAttr(builtImageSrc || fallbackImage);
 
   return `
     <div class="relative">
@@ -32,17 +44,19 @@ module.exports = ({ data = {}, templateContent, url } = {}, { label } = {}) => {
         }
       </div>
       ${
-        title &&
+        safeTitle &&
         `
-        <a class="block color-navy link-cover h4 mb-2" href="${url}">
-          ${title}
+        <a class="block color-navy link-cover h4 mb-2" href="${escapeAttr(
+          safeHref
+        )}">
+          ${safeTitle}
         </a>
         `
       }
       <p class="p-sm">
         <time datetime="${date}">
           ${formatDate(date, locale)}
-        </time> ${author && `by ${author}`}
+        </time> ${safeAuthor && `by ${safeAuthor}`}
       </p>
       ${
         caption &&

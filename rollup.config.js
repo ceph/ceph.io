@@ -12,6 +12,7 @@ const commonjsOptions = {
     './src/_11ty/filters/formatDate.js',
     './src/_11ty/filters/getSingleDigitFromDate.js',
     './src/_11ty/filters/truncate.js',
+    './src/_11ty/filters/htmlSafety.js',
     './src/_11ty/shortcodes/ArticleCard.js',
   ],
   transformMixedEsModules: true,
