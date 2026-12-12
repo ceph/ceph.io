@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 484" width="560" height="484" role="img" font-family='system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif'>
+<title>Docs lines changed in Ceph main, not counting diagrams</title>
+<desc>Top 10 authors by lines under doc/, not counting diagrams, January 1 to November 28, 2026. Emmanuel Ameh (eameh-LF): 17,881; Ville Ojamo (bluikko): 10,772; Alex Ainscow (aainscow): 10,598; Anthony D&#x27;Atri (anthonyeleven): 4,404; Kotresh HR (kotreshhr): 1,515; Willem Jan Withagen (wjwithagen): 1,489; Patrick Donnelly (batrick): 1,249; Matthew Heler (mheler): 1,218; Yuval Lifshitz (yuvalif): 1,098; Shweta Bhosale (ShwetaBhosale1): 1,060.</desc>
+<rect width="560" height="484" fill="#ffffff"/>
+<text x="16" y="32" font-size="19" font-weight="600" fill="#0b0b0b">Docs lines changed in Ceph main,</text>
+<text x="16" y="56" font-size="19" font-weight="600" fill="#0b0b0b">not counting diagrams</text>
+<text x="16" y="80" font-size="14" fill="#52514e">Top 10 authors by lines under doc/, not counting diagrams</text>
+<text x="16" y="100" font-size="14" fill="#52514e">January 1 to November 28, 2026</text>
+<text x="156" y="146.0" font-size="14" text-anchor="end" fill="#0b0b0b">Emmanuel Ameh</text>
+<path d="M168,131.0h318.0a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-318.0z" fill="#2a78d6"/>
+<text x="498.0" y="146.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">17,881</text>
+<text x="156" y="180.0" font-size="14" text-anchor="end" fill="#0b0b0b">Ville Ojamo</text>
+<path d="M168,165.0h190.0a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-190.0z" fill="#2a78d6"/>
+<text x="370.0" y="180.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">10,772</text>
+<text x="156" y="214.0" font-size="14" text-anchor="end" fill="#0b0b0b">Alex Ainscow</text>
+<path d="M168,199.0h186.8a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-186.8z" fill="#2a78d6"/>
+<text x="366.8" y="214.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">10,598</text>
+<text x="156" y="248.0" font-size="14" text-anchor="end" fill="#0b0b0b">Anthony D&#x27;Atri</text>
+<path d="M168,233.0h75.3a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-75.3z" fill="#2a78d6"/>
+<text x="255.3" y="248.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">4,404</text>
+<text x="156" y="282.0" font-size="14" text-anchor="end" fill="#0b0b0b">Kotresh HR</text>
+<path d="M168,267.0h23.3a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-23.3z" fill="#2a78d6"/>
+<text x="203.3" y="282.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">1,515</text>
+<text x="156" y="316.0" font-size="14" text-anchor="end" fill="#0b0b0b">Willem Jan Withagen</text>
+<path d="M168,301.0h22.8a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-22.8z" fill="#2a78d6"/>
+<text x="202.8" y="316.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">1,489</text>
+<text x="156" y="350.0" font-size="14" text-anchor="end" fill="#0b0b0b">Patrick Donnelly</text>
+<path d="M168,335.0h18.5a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-18.5z" fill="#2a78d6"/>
+<text x="198.5" y="350.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">1,249</text>
+<text x="156" y="384.0" font-size="14" text-anchor="end" fill="#0b0b0b">Matthew Heler</text>
+<path d="M168,369.0h17.9a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-17.9z" fill="#2a78d6"/>
+<text x="197.9" y="384.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">1,218</text>
+<text x="156" y="418.0" font-size="14" text-anchor="end" fill="#0b0b0b">Yuval Lifshitz</text>
+<path d="M168,403.0h15.8a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-15.8z" fill="#2a78d6"/>
+<text x="195.8" y="418.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">1,098</text>
+<text x="156" y="452.0" font-size="14" text-anchor="end" fill="#0b0b0b">Shweta Bhosale</text>
+<path d="M168,437.0h15.1a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-15.1z" fill="#2a78d6"/>
+<text x="195.1" y="452.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">1,060</text>
+<line x1="168" y1="128" x2="168" y2="460" stroke="#c3c2b7" stroke-width="1"/>
+</svg>
