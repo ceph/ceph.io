@@ -142,7 +142,7 @@ them or need a developer's input. Some answers were a long time coming:
 a 2015 request to document `include/xlist.h` is now answered by a merged
 PR.
 
-The walk and Anthony's other docs work this year add up to:
+The walk and the author's other docs work this year add up to:
 
 * 157 PRs opened against `main`: 127 merged, 26 open, and 4 closed
   without merging.
