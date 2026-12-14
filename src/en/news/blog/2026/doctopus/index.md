@@ -68,53 +68,25 @@ kept the governance and release process pages current.
 From January 1 through December 14, 745 pull requests that changed the
 docs merged into `main`, from 153 authors. A PR counts when its merge
 changed at least one line under `doc/`, not counting release notes,
-changelogs, and SVG images, and its lines are the lines it added plus the
-lines it removed there. The developer guide and design documents live
-under `doc/dev/`, so the line counts are also split between `doc/dev/`
-and the rest of `doc/`. Another line count leaves out diagrams: the
-ditaa, Graphviz, and Mermaid blocks in the pages. Anthony's bars and
-table row also count his docs PRs that were still open on December 14:
-21 to `main` and 177 backports. Here are the top ten by each measure.
+changelogs, and SVG images. Anthony's bar also counts his 21 docs PRs
+that were still open on December 14.
 
 ![Bar chart of the top docs contributors by merged PRs that changed doc/ in 2026, through December 14: Anthony D'Atri 137 (116 merged and 21 open), Emmanuel Ameh 99, Ville Ojamo 97, Patrick Donnelly 31, Matthew Heler 20, Kefu Chai 18, Shweta Bhosale 14, John Mulligan 12, MoeinTavakoli 11, and Alex Ainscow 10. Includes Anthony D'Atri's 21 docs PRs still open on December 14.](images/top-docs-prs.svg)
 
-![Bar chart of the top docs contributors by lines added plus removed under doc/ in 2026, through December 14: Emmanuel Ameh 22,995, Anthony D'Atri 12,044 (8,915 merged and 3,129 open), Alex Ainscow 11,300, Ville Ojamo 10,788, Patrick Donnelly 1,595, Kotresh HR 1,515, Willem Jan Withagen 1,508, Matthew Heler 1,243, Yuval Lifshitz 1,098, and Shweta Bhosale 1,060. Includes the lines of Anthony D'Atri's 21 docs PRs still open on December 14.](images/top-docs-lines.svg)
+Writing docs is half the work; reviewing them is the other half. From
+January 1 through December 14, 1,911 ceph/ceph PRs with the
+`documentation` label were opened, and 169 people reviewed docs PRs
+written by someone else. Each bar counts the other people's docs PRs
+that person reviewed, not counting bots.
 
-![Bar chart of the top docs contributors by lines added plus removed under doc/, not counting diagrams, in 2026, through December 14: Emmanuel Ameh 21,535, Anthony D'Atri 12,029 (8,900 merged and 3,129 open), Alex Ainscow 11,014, Ville Ojamo 10,776, Patrick Donnelly 1,593, Kotresh HR 1,515, Willem Jan Withagen 1,489, Matthew Heler 1,243, Yuval Lifshitz 1,098, and Shweta Bhosale 1,060. Includes the lines of Anthony D'Atri's 21 docs PRs still open on December 14.](images/top-docs-lines-nodiag.svg)
+![Bar chart of the top reviewers of other people's docs PRs in 2026, through December 14: Anthony D'Atri 712, Emmanuel Ameh 199, Ville Ojamo 149, Patrick Donnelly 118, Ilya Dryomov 93, Casey Bodley 90, Adam Emerson 73, Yuval Lifshitz 68, Venky Shankar 57, and Kefu Chai 50.](images/top-docs-reviews.svg)
 
-![Bar chart of the top docs contributors by lines added plus removed under doc/, not counting doc/dev/, in 2026, through December 14: Emmanuel Ameh 22,991, Anthony D'Atri 11,629 (8,606 merged and 3,023 open), Ville Ojamo 10,556, Alex Ainscow 3,080, Kotresh HR 1,328, Willem Jan Withagen 1,308, Matthew Heler 1,240, Yuval Lifshitz 1,098, Shweta Bhosale 999, and Ondřej Kukla 888. Includes the lines of Anthony D'Atri's 21 docs PRs still open on December 14.](images/top-docs-lines-user.svg)
+Many docs PRs fix a reported problem. 369 of the 745 merged docs PRs
+link a tracker.ceph.com issue, from 97 authors. Counting backports and
+PRs still in review too, Anthony's PRs addressed 201 tracker issues
+this year.
 
-![Bar chart of the top docs contributors by lines added plus removed under doc/dev/, in 2026, through December 14: Alex Ainscow 8,220, Matan Breizman 1,015, Patrick Donnelly 1,000, Matty Williams 920, David Galloway 492, Anthony D'Atri 415 (309 merged and 106 open), Zhang Song 333, Venky Shankar 263, Naveen Naidu 252, and Ville Ojamo 232. Includes the lines of Anthony D'Atri's 21 docs PRs still open on December 14.](images/top-docs-lines-dev.svg)
-
-The same numbers, for everyone in any of those top tens:
-
-| Contributor | GitHub | PRs | All lines | Without diagrams | Outside doc/dev/ | In doc/dev/ |
-| --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Anthony D'Atri | [anthonyeleven](https://github.com/anthonyeleven) | 137 | 12,044 | 12,029 | 11,629 | 415 |
-| Emmanuel Ameh | [eameh-LF](https://github.com/eameh-LF) | 99 | 22,995 | 21,535 | 22,991 | 4 |
-| Ville Ojamo | [bluikko](https://github.com/bluikko) | 97 | 10,788 | 10,776 | 10,556 | 232 |
-| Patrick Donnelly | [batrick](https://github.com/batrick) | 31 | 1,595 | 1,593 | 595 | 1,000 |
-| Matthew Heler | [mheler](https://github.com/mheler) | 20 | 1,243 | 1,243 | 1,240 | 3 |
-| Kefu Chai | [tchaikov](https://github.com/tchaikov) | 18 | 808 | 808 | 761 | 47 |
-| Shweta Bhosale | [ShwetaBhosale1](https://github.com/ShwetaBhosale1) | 14 | 1,060 | 1,060 | 999 | 61 |
-| John Mulligan | [phlogistonjohn](https://github.com/phlogistonjohn) | 12 | 475 | 475 | 475 | 0 |
-| MoeinTavakoli | [MoeinTavakoli](https://github.com/MoeinTavakoli) | 11 | 144 | 144 | 144 | 0 |
-| Alex Ainscow | [aainscow](https://github.com/aainscow) | 10 | 11,300 | 11,014 | 3,080 | 8,220 |
-| Kotresh HR | [kotreshhr](https://github.com/kotreshhr) | 9 | 1,515 | 1,515 | 1,328 | 187 |
-| Yuval Lifshitz | [yuvalif](https://github.com/yuvalif) | 7 | 1,098 | 1,098 | 1,098 | 0 |
-| David Galloway | [djgalloway](https://github.com/djgalloway) | 7 | 519 | 519 | 27 | 492 |
-| Matan Breizman | [Matan-B](https://github.com/Matan-B) | 3 | 1,027 | 1,027 | 12 | 1,015 |
-| Matty Williams | [MattyWilliams22](https://github.com/MattyWilliams22) | 2 | 949 | 847 | 29 | 920 |
-| Ondřej Kukla | [kuklaondrej](https://github.com/kuklaondrej) | 2 | 888 | 888 | 888 | 0 |
-| Zhang Song | [zhscn](https://github.com/zhscn) | 2 | 333 | 333 | 0 | 333 |
-| Willem Jan Withagen | [wjwithagen](https://github.com/wjwithagen) | 1 | 1,508 | 1,489 | 1,308 | 200 |
-| Venky Shankar | [vshankar](https://github.com/vshankar) | 1 | 263 | 263 | 0 | 263 |
-| Naveen Naidu | [Naveenaidu](https://github.com/Naveenaidu) | 1 | 252 | 252 | 0 | 252 |
-
-The two measures tell different stories. Line counts favor big rewrites
-and new design documents. PR counts favor the steady work of making one
-page better at a time. Both matter, and neither one counts reviews,
-which shape the docs as much as the words do.
+![Bar chart of the top docs contributors by merged docs PRs into main that link a tracker issue, in 2026, through December 14: Anthony D'Atri 105, Emmanuel Ameh 40, Matthew Heler 19, Shweta Bhosale 14, Kotresh HR 8, Alex Ainscow 6, Ashwin Joshi 6, Ville Ojamo 6, Redouane Kachach 6, and Guillaume Abrioux and Sridhar Seshasayee tied at 5.](images/top-docs-tracker.svg)
 
 Docs fixes reach the people running a release only when they're
 backported to its branch. From January 1 through December 14, 184
@@ -124,6 +96,18 @@ into Reef, and 1 into Quincy. Anthony's bar also counts his 177 docs
 backports that were still open on December 14.
 
 ![Bar chart of the top docs contributors by merged backport PRs that changed doc/ in 2026, through December 14: Anthony D'Atri 202 (25 merged and 177 open), Matthew Heler 19, Patrick Donnelly 16, Ville Ojamo 13, Sridhar Seshasayee 10, Nitzan Mordechai 8, Laura Flores 7, Ramin Najjarbashi 6, and Casey Bodley and Ilya Dryomov tied at 5. Includes Anthony D'Atri's 177 docs backport PRs still open on December 14.](images/top-docs-backports.svg)
+
+Counting every kind of change, not only docs, 1,425 PRs merged into
+the release branches from January 1 through December 14, from 129
+authors: 339 into Umbrella, 672 into Tentacle, 400 into Squid, 13 into
+Reef, and 1 into Quincy.
+
+![Bar chart of the top contributors by merged PRs of any kind into the release branches in 2026, through December 14: Patrick Donnelly 87, Ilya Dryomov 81, Matthew Heler 76, Jos Collin 56, Nitzan Mordechai 55, Casey Bodley 54, Guillaume Abrioux 53, Anthony D'Atri 46, Kefu Chai 36, and Adam Emerson and David Galloway tied at 35.](images/top-release-prs.svg)
+
+The docs aren't the only words people read. 245 PRs merged into
+ceph.io, the site this post is on, from 37 authors.
+
+![Bar chart of the top contributors by merged ceph.io PRs in 2026, through December 14: Anthony M 110, Anthony D'Atri 23, Emmanuel Ameh 13, Benjamin Sternthal 10, Jakesquelch 10, Yuri Weinstein 10, Laura Flores 9, Joseph Mundackal 5, and Dan van der Ster and Deepika Upadhyay tied at 4.](images/top-cephio-prs.svg)
 
 
 ## Slicing the pie

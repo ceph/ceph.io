@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 460" width="560" height="460" role="img" font-family='system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif'>
+<title>Pull requests merged into ceph.io</title>
+<desc>Top 10 authors by merged PRs to the website and blog, January 1 to December 14, 2026. Anthony M (anthonymicmidd): 110; Anthony D&#x27;Atri (anthonyeleven): 23; Emmanuel Ameh (eameh-LF): 13; Benjamin Sternthal (bensternthal): 10; Jakesquelch (Jakesquelch): 10; Yuri Weinstein (yuriw): 10; Laura Flores (ljflores): 9; Joseph Mundackal (jmundack): 5; Dan van der Ster (dvanders): 4; Deepika Upadhyay (ideepika): 4.</desc>
+<rect width="560" height="460" fill="#ffffff"/>
+<text x="16" y="32" font-size="19" font-weight="600" fill="#0b0b0b">Pull requests merged into ceph.io</text>
+<text x="16" y="56" font-size="14" fill="#52514e">Top 10 authors by merged PRs to the website and blog</text>
+<text x="16" y="76" font-size="14" fill="#52514e">January 1 to December 14, 2026</text>
+<text x="156" y="122.0" font-size="14" text-anchor="end" fill="#0b0b0b">Anthony M</text>
+<path d="M168,107.0h318.0a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-318.0z" fill="#2a78d6"/>
+<text x="498.0" y="122.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">110</text>
+<text x="156" y="156.0" font-size="14" text-anchor="end" fill="#0b0b0b">Anthony D&#x27;Atri</text>
+<path d="M168,141.0h63.3a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-63.3z" fill="#2a78d6"/>
+<text x="243.3" y="156.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">23</text>
+<text x="156" y="190.0" font-size="14" text-anchor="end" fill="#0b0b0b">Emmanuel Ameh</text>
+<path d="M168,175.0h34.1a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-34.1z" fill="#2a78d6"/>
+<text x="214.1" y="190.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">13</text>
+<text x="156" y="224.0" font-size="14" text-anchor="end" fill="#0b0b0b">Benjamin Sternthal</text>
+<path d="M168,209.0h25.3a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-25.3z" fill="#2a78d6"/>
+<text x="205.3" y="224.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">10</text>
+<text x="156" y="258.0" font-size="14" text-anchor="end" fill="#0b0b0b">Jakesquelch</text>
+<path d="M168,243.0h25.3a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-25.3z" fill="#2a78d6"/>
+<text x="205.3" y="258.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">10</text>
+<text x="156" y="292.0" font-size="14" text-anchor="end" fill="#0b0b0b">Yuri Weinstein</text>
+<path d="M168,277.0h25.3a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-25.3z" fill="#2a78d6"/>
+<text x="205.3" y="292.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">10</text>
+<text x="156" y="326.0" font-size="14" text-anchor="end" fill="#0b0b0b">Laura Flores</text>
+<path d="M168,311.0h22.3a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-22.3z" fill="#2a78d6"/>
+<text x="202.3" y="326.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">9</text>
+<text x="156" y="360.0" font-size="14" text-anchor="end" fill="#0b0b0b">Joseph Mundackal</text>
+<path d="M168,345.0h10.6a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-10.6z" fill="#2a78d6"/>
+<text x="190.6" y="360.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">5</text>
+<text x="156" y="394.0" font-size="14" text-anchor="end" fill="#0b0b0b">Dan van der Ster</text>
+<path d="M168,379.0h7.7a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-7.7z" fill="#2a78d6"/>
+<text x="187.7" y="394.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">4</text>
+<text x="156" y="428.0" font-size="14" text-anchor="end" fill="#0b0b0b">Deepika Upadhyay</text>
+<path d="M168,413.0h7.7a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-7.7z" fill="#2a78d6"/>
+<text x="187.7" y="428.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">4</text>
+<line x1="168" y1="104" x2="168" y2="436" stroke="#c3c2b7" stroke-width="1"/>
+</svg>
