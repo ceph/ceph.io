@@ -92,8 +92,7 @@ Docs fixes reach the people running a release only when they're
 backported to its branch. From January 1 through December 14, 184
 backport PRs that changed the docs merged into the release branches,
 from 48 authors: 57 into Umbrella, 68 into Tentacle, 54 into Squid, 4
-into Reef, and 1 into Quincy. Anthony's bar also counts his 177 docs
-backports that were still open on December 14.
+into Reef, and 1 into Quincy.
 
 ![Bar chart of the top docs contributors by merged backport PRs that changed doc/ in 2026, through December 14: Anthony D'Atri 202 (25 merged and 177 open), Matthew Heler 19, Patrick Donnelly 16, Ville Ojamo 13, Sridhar Seshasayee 10, Nitzan Mordechai 8, Laura Flores 7, Ramin Najjarbashi 6, and Casey Bodley and Ilya Dryomov tied at 5. Includes Anthony D'Atri's 177 docs backport PRs still open on December 14.](images/top-docs-backports.svg)
 
