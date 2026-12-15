@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T05:25+00:00",
+  "generated": "2026-12-15T05:28+00:00",
   "models": {
     "tag_to_announce": {
       "n": 8,
@@ -63,10 +63,10 @@
       "target_eol": "2026-12-02",
       "actual_eol": null,
       "evidence": [
-        "squid-release branch was frozen for QA on 2026-12-11",
-        "GitHub milestone v19.2.8: 153/153 PRs merged",
+        "squid-release branch was frozen for QA on 2026-12-14",
+        "GitHub milestone v19.2.8: 154/154 PRs merged",
         "The v19.2.8 merge window opened 2026-10-14 (community calendar)",
-        "432 commits on the squid branch since v19.2.7",
+        "437 commits on the squid branch since v19.2.7",
         "releases.yml lists target EOL 2026-12-02; the two-major policy puts it after Umbrella GA instead"
       ],
       "links": [
@@ -83,18 +83,18 @@
       "stage": "qe",
       "eta": {
         "basis": "QA freeze \u2192 announcement",
-        "earliest": "2026-12-16",
-        "likely": "2026-12-22",
-        "latest": "2026-12-31",
+        "earliest": "2026-12-19",
+        "likely": "2026-12-25",
+        "latest": "2027-01-03",
         "samples": 8
       },
-      "summary": "Squid 19.2.8 is in QA / release validation: most likely around 2026-12-22 (range 2026-12-16 \u2013 2026-12-31). Umbrella GA was 2026-10-28, so 19.2.8 is expected to be the last squid release and Squid goes EOL with it.",
+      "summary": "Squid 19.2.8 is in QA / release validation: most likely around 2026-12-25 (range 2026-12-19 \u2013 2027-01-03). Umbrella GA was 2026-10-28, so 19.2.8 is expected to be the last squid release and Squid goes EOL with it.",
       "eol": {
         "final_release": "19.2.8",
         "successor": "Umbrella",
-        "likely": "2026-12-22",
-        "earliest": "2026-12-22",
-        "latest": "2027-01-07",
+        "likely": "2026-12-25",
+        "earliest": "2026-12-25",
+        "latest": "2027-01-10",
         "far": false
       }
     },
@@ -156,10 +156,10 @@
       "actual_eol": null,
       "evidence": [
         "Release notes PR ceph.io#1293 opened 2026-12-10",
-        "umbrella-release branch was frozen for QA on 2026-12-11",
-        "GitHub milestone v21.2.1: 112/112 PRs merged",
+        "umbrella-release branch was frozen for QA on 2026-12-14",
+        "GitHub milestone v21.2.1: 113/113 PRs merged",
         "The v21.2.1 merge window opened 2026-10-28 (community calendar)",
-        "327 commits on the umbrella branch since v21.2.0",
+        "332 commits on the umbrella branch since v21.2.0",
         "releases.yml lists target EOL 2028-06-01; the two-major policy puts it after 23.2.0 GA instead"
       ],
       "links": [
