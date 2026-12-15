@@ -129,7 +129,19 @@ them or need a developer's input. Some answers were a long time coming:
 a 2015 request to document `include/xlist.h` is now answered by a merged
 PR.
 
-Many open docs PRs need reviewers. Here are
+Across all authors, the docs PRs opened from January 1 through December
+14 add up to:
+
+- 1,148 PRs against `main`, from 232 authors: 692 merged, 314 open, and
+  142 closed without merging.
+- 461 backport PRs, from 62 authors, to Umbrella (178), Tentacle (198),
+  Squid (74), Reef (10), and Quincy (1): 169 merged, 256 open, and 36
+  closed without merging.
+- 481 tracker issues named by the merged and open PRs against `main`.
+  291 are closed, 15 more have a fix merged, and 175 have a fix in
+  review.
+
+Those open PRs need reviewers. Here are
 [all open PRs with the documentation label](https://github.com/ceph/ceph/pulls?q=is%3Apr+is%3Aopen+label%3Adocumentation),
 and [the ones still waiting for an approval](https://github.com/ceph/ceph/pulls?q=is%3Apr+is%3Aopen+label%3Adocumentation+draft%3Afalse+review%3Arequired).
 If one touches a part of Ceph you know, please take a look.
