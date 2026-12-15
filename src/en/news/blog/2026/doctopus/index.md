@@ -43,8 +43,9 @@ Much of what the docs team does happens where you don't see it:
 - **Backports.** A fix on `main` helps people only when it reaches the
   release they run, so docs fixes also go to the Umbrella, Tentacle,
   and Squid branches, to each release where they make sense.
-- **The build.** Since November 30, the Read the Docs build fails on
-  new warnings, and the docs build has a link check.
+- **The build.** Since November 30, a PR that adds a docs warning fails
+  its Read the Docs check instead of merging with it, and
+  `admin/build-doc linkcheck` checks the docs' links.
 
 In May, [Emmanuel Ameh joined the Ceph Foundation](../from-laminated-pages-to-petabytes/)
 as our Technical Writer. Since then he has rebuilt the Start Here
