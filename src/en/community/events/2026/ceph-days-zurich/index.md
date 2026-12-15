@@ -34,6 +34,10 @@ Here is how you can join us:
 
 <br/>
 
+## Event Videos 
+  
+<a class="button" href="https://www.youtube.com/playlist?list=PLMUuMXyWMy4k">Recordings</a>
+
 ## Schedule
 
 ### Block 1: Welcome, Keynote & Operations Management
