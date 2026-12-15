@@ -132,7 +132,7 @@ PR.
 Across all authors, the docs PRs opened from January 1 through December
 14 add up to:
 
-- 1,148 PRs against `main`, from 232 authors: 692 merged, 314 open, and
+- 1,148 PRs against `main`, from 232 authors: 693 merged, 313 open, and
   142 closed without merging.
 - 461 backport PRs, from 62 authors, to Umbrella (178), Tentacle (198),
   Squid (74), Reef (10), and Quincy (1): 169 merged, 256 open, and 36
