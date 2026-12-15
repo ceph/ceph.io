@@ -82,9 +82,7 @@ that person reviewed, not counting bots.
 ![Bar chart of the top reviewers of other people's docs PRs in 2026, through December 14: Anthony D'Atri 712, Emmanuel Ameh 199, Ville Ojamo 149, Patrick Donnelly 118, Ilya Dryomov 93, Casey Bodley 90, Adam Emerson 73, Yuval Lifshitz 68, Venky Shankar 57, and Kefu Chai 50.](images/top-docs-reviews.svg)
 
 Many docs PRs fix a reported problem. 369 of the 745 merged docs PRs
-link a tracker.ceph.com issue, from 97 authors. Counting backports and
-PRs still in review too, Anthony's PRs addressed 201 tracker issues
-this year.
+link a tracker.ceph.com issue, from 97 authors.
 
 ![Bar chart of the top docs contributors by merged docs PRs into main that link a tracker issue, in 2026, through December 14: Anthony D'Atri 105, Emmanuel Ameh 40, Matthew Heler 19, Shweta Bhosale 14, Kotresh HR 8, Alex Ainscow 6, Ashwin Joshi 6, Ville Ojamo 6, Redouane Kachach 6, and Guillaume Abrioux and Sridhar Seshasayee tied at 5.](images/top-docs-tracker.svg)
 
