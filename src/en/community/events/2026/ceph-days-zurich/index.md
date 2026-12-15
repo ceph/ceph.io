@@ -33,7 +33,8 @@ Here is how you can join us:
 - ~~**Event Date:** 2026-10-14~~
 
 <br/>
-### Event Videos 
+
+## Event Videos 
   
 <a class="button" href="https://www.youtube.com/playlist?list=PLMUuMXyWMy4k">Recordings</a>
 
