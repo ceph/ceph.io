@@ -67,10 +67,9 @@ kept the governance and release process pages current.
 From January 1 through December 14, 745 pull requests that changed the
 docs merged into `main`, from 153 authors. A PR counts when its merge
 changed at least one line under `doc/`, not counting release notes,
-changelogs, and SVG images. Anthony's bar also counts his 21 docs PRs
-that were still open on December 14.
+changelogs, and SVG images.
 
-![Bar chart of the top docs contributors by merged PRs that changed doc/ in 2026, through December 14: Anthony D'Atri 137 (116 merged and 21 open), Emmanuel Ameh 99, Ville Ojamo 97, Patrick Donnelly 31, Matthew Heler 20, Kefu Chai 18, Shweta Bhosale 14, John Mulligan 12, MoeinTavakoli 11, and Alex Ainscow 10. Includes Anthony D'Atri's 21 docs PRs still open on December 14.](images/top-docs-prs.svg)
+![Bar chart of the top docs contributors by merged PRs that changed doc/ in 2026, through December 14: Anthony D'Atri 137 (116 merged and 21 open), Emmanuel Ameh 99, Ville Ojamo 97, Patrick Donnelly 31, Matthew Heler 20, Kefu Chai 18, Shweta Bhosale 14, John Mulligan 12, MoeinTavakoli 11, and Alex Ainscow 10.](images/top-docs-prs.svg)
 
 Writing docs is half the work; reviewing them is the other half. From
 January 1 through December 14, 1,911 ceph/ceph PRs with the
@@ -91,7 +90,7 @@ backport PRs that changed the docs merged into the release branches,
 from 48 authors: 57 into Umbrella, 68 into Tentacle, 54 into Squid, 4
 into Reef, and 1 into Quincy.
 
-![Bar chart of the top docs contributors by merged backport PRs that changed doc/ in 2026, through December 14: Anthony D'Atri 202 (25 merged and 177 open), Matthew Heler 19, Patrick Donnelly 16, Ville Ojamo 13, Sridhar Seshasayee 10, Nitzan Mordechai 8, Laura Flores 7, Ramin Najjarbashi 6, and Casey Bodley and Ilya Dryomov tied at 5. Includes Anthony D'Atri's 177 docs backport PRs still open on December 14.](images/top-docs-backports.svg)
+![Bar chart of the top docs contributors by merged backport PRs that changed doc/ in 2026, through December 14: Anthony D'Atri 202 (25 merged and 177 open), Matthew Heler 19, Patrick Donnelly 16, Ville Ojamo 13, Sridhar Seshasayee 10, Nitzan Mordechai 8, Laura Flores 7, Ramin Najjarbashi 6, and Casey Bodley and Ilya Dryomov tied at 5.](images/top-docs-backports.svg)
 
 The docs aren't the only words people read. 245 PRs merged into
 ceph.io, the site this post is on, from 37 authors.
@@ -130,18 +129,7 @@ them or need a developer's input. Some answers were a long time coming:
 a 2015 request to document `include/xlist.h` is now answered by a merged
 PR.
 
-The walk and the author's other docs work this year add up to:
-
-- 157 PRs opened against `main`: 127 merged, 26 open, and 4 closed
-  without merging.
-- 207 backport PRs to carry those changes to Umbrella (103), Tentacle
-  (93), and Squid (11): 27 merged, 178 open, and 2 closed.
-- 201 tracker issues addressed. 179 are closed, including 66 closed
-  because `main` showed the work was already done, the issue no longer
-  applied, or it duplicated another. 22 more have a fix merged or in
-  review.
-
-Those open PRs need reviewers, and so do many others. Here are
+Many open docs PRs need reviewers. Here are
 [all open PRs with the documentation label](https://github.com/ceph/ceph/pulls?q=is%3Apr+is%3Aopen+label%3Adocumentation),
 and [the ones still waiting for an approval](https://github.com/ceph/ceph/pulls?q=is%3Apr+is%3Aopen+label%3Adocumentation+draft%3Afalse+review%3Arequired).
 If one touches a part of Ceph you know, please take a look.
