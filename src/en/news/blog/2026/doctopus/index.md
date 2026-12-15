@@ -95,7 +95,7 @@ into Reef, and 1 into Quincy.
 The docs aren't the only words people read. 245 PRs merged into
 ceph.io, the site this post is on, from 37 authors.
 
-![Bar chart of the top contributors by merged ceph.io PRs in 2026, through December 14: Anthony M 110, Anthony D'Atri 23, Emmanuel Ameh 13, Benjamin Sternthal 10, Jakesquelch 10, Yuri Weinstein 10, Laura Flores 9, Joseph Mundackal 5, and Dan van der Ster and Deepika Upadhyay tied at 4.](images/top-cephio-prs.svg)
+![Bar chart of the top contributors by merged ceph.io PRs in 2026, through December 14: Anthony Middleton 110, Anthony D'Atri 23, Emmanuel Ameh 13, Benjamin Sternthal 10, Jakesquelch 10, Yuri Weinstein 10, Laura Flores 9, Joseph Mundackal 5, and Dan van der Ster and Deepika Upadhyay tied at 4.](images/top-cephio-prs.svg)
 
 ## Slicing the pie
 

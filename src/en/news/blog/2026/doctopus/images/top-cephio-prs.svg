@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 460" width="560" height="460" role="img" font-family='system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif'>
 <title>Pull requests merged into ceph.io</title>
-<desc>Top 10 authors by merged PRs to the website and blog, January 1 to December 14, 2026. Anthony M (anthonymicmidd): 110; Anthony D&#x27;Atri (anthonyeleven): 23; Emmanuel Ameh (eameh-LF): 13; Benjamin Sternthal (bensternthal): 10; Jakesquelch (Jakesquelch): 10; Yuri Weinstein (yuriw): 10; Laura Flores (ljflores): 9; Joseph Mundackal (jmundack): 5; Dan van der Ster (dvanders): 4; Deepika Upadhyay (ideepika): 4.</desc>
+<desc>Top 10 authors by merged PRs to the website and blog, January 1 to December 14, 2026. Anthony Middleton (anthonymicmidd): 110; Anthony D&#x27;Atri (anthonyeleven): 23; Emmanuel Ameh (eameh-LF): 13; Benjamin Sternthal (bensternthal): 10; Jakesquelch (Jakesquelch): 10; Yuri Weinstein (yuriw): 10; Laura Flores (ljflores): 9; Joseph Mundackal (jmundack): 5; Dan van der Ster (dvanders): 4; Deepika Upadhyay (ideepika): 4.</desc>
 <rect width="560" height="460" fill="#ffffff"/>
 <text x="16" y="32" font-size="19" font-weight="600" fill="#0b0b0b">Pull requests merged into ceph.io</text>
 <text x="16" y="56" font-size="14" fill="#52514e">Top 10 authors by merged PRs to the website and blog</text>
 <text x="16" y="76" font-size="14" fill="#52514e">January 1 to December 14, 2026</text>
-<text x="156" y="122.0" font-size="14" text-anchor="end" fill="#0b0b0b">Anthony M</text>
+<text x="156" y="122.0" font-size="14" text-anchor="end" fill="#0b0b0b">Anthony Middleton</text>
 <path d="M168,107.0h318.0a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-318.0z" fill="#2a78d6"/>
 <text x="498.0" y="122.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">110</text>
 <text x="156" y="156.0" font-size="14" text-anchor="end" fill="#0b0b0b">Anthony D&#x27;Atri</text>
