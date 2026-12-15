@@ -41,8 +41,8 @@ Much of what the docs team does happens where you don't see it:
   developers, and the docs team itself. Each one needs someone to check
   whether it's still true on `main` and what would fix it.
 - **Backports.** A fix on `main` helps people only when it reaches the
-  release they run, so docs fixes go to the Umbrella, Tentacle, and
-  Squid branches too.
+  release they run, so docs fixes also go to the Umbrella, Tentacle,
+  and Squid branches, to each release where they make sense.
 - **The build.** Since November 30, the Read the Docs build fails on
   new warnings, and the docs build has a link check.
 
