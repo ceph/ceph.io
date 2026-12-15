@@ -16,7 +16,6 @@ plenty of company: this year 153 people changed the docs. This post is
 about what they did, and about how we've been working through a
 documentation backlog that dates back to 2014.
 
-
 ## What the docs team does
 
 Ceph's documentation lives with the code in the
@@ -31,20 +30,20 @@ the librados C API come from comments in the code under `src/`.
 
 Much of what the docs team does happens where you don't see it:
 
-* **Review.** GitHub asks the `doc-writers` team to review every pull
+- **Review.** GitHub asks the `doc-writers` team to review every pull
   request that touches `doc/` or an `.rst` file. We check that a change
   is accurate, that it reads clearly to someone who didn't write the
   code, and that it builds.
-* **Writing and rewriting.** New features need pages, and old pages
+- **Writing and rewriting.** New features need pages, and old pages
   drift away from what the code does.
-* **Triage.** Documentation issues on
+- **Triage.** Documentation issues on
   [tracker.ceph.com](https://tracker.ceph.com/) come from users,
   developers, and the docs team itself. Each one needs someone to check
   whether it's still true on `main` and what would fix it.
-* **Backports.** A fix on `main` helps people only when it reaches the
+- **Backports.** A fix on `main` helps people only when it reaches the
   release they run, so docs fixes go to the Umbrella, Tentacle, and
   Squid branches too.
-* **The build.** Since November 30, the Read the Docs build fails on
+- **The build.** Since November 30, the Read the Docs build fails on
   new warnings, and the docs build has a link check.
 
 In May, [Emmanuel Ameh joined the Ceph Foundation](../from-laminated-pages-to-petabytes/)
@@ -61,7 +60,6 @@ erasure-coded stretch clusters. Yuval Lifshitz documented S3 Vectors
 support in RGW. Jamie Pryde documented pool migration. Willem Jan
 Withagen updated the FreeBSD and ceph-volume ZFS docs. Patrick Donnelly
 kept the governance and release process pages current.
-
 
 ## The year in numbers
 
@@ -99,7 +97,6 @@ ceph.io, the site this post is on, from 37 authors.
 
 ![Bar chart of the top contributors by merged ceph.io PRs in 2026, through December 14: Anthony M 110, Anthony D'Atri 23, Emmanuel Ameh 13, Benjamin Sternthal 10, Jakesquelch 10, Yuri Weinstein 10, Laura Flores 9, Joseph Mundackal 5, and Dan van der Ster and Deepika Upadhyay tied at 4.](images/top-cephio-prs.svg)
 
-
 ## Slicing the pie
 
 In November,
@@ -112,7 +109,6 @@ alongside a rewritten
 [PG Calc](https://docs.ceph.com/en/latest/rados/operations/pgcalc/).
 Both merged into `main` in November, the Umbrella backport has merged,
 and the Tentacle backport is in review.
-
 
 ## Many arms on the backlog
 
@@ -135,11 +131,11 @@ PR.
 
 The walk and the author's other docs work this year add up to:
 
-* 157 PRs opened against `main`: 127 merged, 26 open, and 4 closed
+- 157 PRs opened against `main`: 127 merged, 26 open, and 4 closed
   without merging.
-* 207 backport PRs to carry those changes to Umbrella (103), Tentacle
+- 207 backport PRs to carry those changes to Umbrella (103), Tentacle
   (93), and Squid (11): 27 merged, 178 open, and 2 closed.
-* 201 tracker issues addressed. 179 are closed, including 66 closed
+- 201 tracker issues addressed. 179 are closed, including 66 closed
   because `main` showed the work was already done, the issue no longer
   applied, or it duplicated another. 22 more have a fix merged or in
   review.
@@ -148,7 +144,6 @@ Those open PRs need reviewers, and so do many others. Here are
 [all open PRs with the documentation label](https://github.com/ceph/ceph/pulls?q=is%3Apr+is%3Aopen+label%3Adocumentation),
 and [the ones still waiting for an approval](https://github.com/ceph/ceph/pulls?q=is%3Apr+is%3Aopen+label%3Adocumentation+draft%3Afalse+review%3Arequired).
 If one touches a part of Ceph you know, please take a look.
-
 
 ## Join in
 
