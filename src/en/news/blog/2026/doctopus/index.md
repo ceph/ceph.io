@@ -96,13 +96,6 @@ into Reef, and 1 into Quincy.
 
 ![Bar chart of the top docs contributors by merged backport PRs that changed doc/ in 2026, through December 14: Anthony D'Atri 202 (25 merged and 177 open), Matthew Heler 19, Patrick Donnelly 16, Ville Ojamo 13, Sridhar Seshasayee 10, Nitzan Mordechai 8, Laura Flores 7, Ramin Najjarbashi 6, and Casey Bodley and Ilya Dryomov tied at 5. Includes Anthony D'Atri's 177 docs backport PRs still open on December 14.](images/top-docs-backports.svg)
 
-Counting every kind of change, not only docs, 1,425 PRs merged into
-the release branches from January 1 through December 14, from 129
-authors: 339 into Umbrella, 672 into Tentacle, 400 into Squid, 13 into
-Reef, and 1 into Quincy.
-
-![Bar chart of the top contributors by merged PRs of any kind into the release branches in 2026, through December 14: Patrick Donnelly 87, Ilya Dryomov 81, Matthew Heler 76, Jos Collin 56, Nitzan Mordechai 55, Casey Bodley 54, Guillaume Abrioux 53, Anthony D'Atri 46, Kefu Chai 36, and Adam Emerson and David Galloway tied at 35.](images/top-release-prs.svg)
-
 The docs aren't the only words people read. 245 PRs merged into
 ceph.io, the site this post is on, from 37 authors.
 
