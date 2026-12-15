@@ -27,7 +27,7 @@ Engage with the expert Ceph team, customers, and partners to discuss the latest 
 - **Speakers receive confirmation of acceptance:** TBD
 - **Schedule Announcement:** TBD
 - **Registration Opens:** TBD
-- **Event Date:** TBD
+- **Event Date:** March 25, 2027
 
 <br />
 
