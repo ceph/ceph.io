@@ -2,14 +2,14 @@
 title: "Ceph Object Storage Tiering Enhancements. Part One"
 
 date: 2024-12-27
-author: Daniel Parkes, Anthony D'Atri (IBM)
+author: Daniel Parkes, Anthony D'Atri
 tags:
   - ceph
   - rgw
   - s3
 ---
 
-##  IBM Storage Ceph Object Storage Tiering Enhancements. Part One
+##  Ceph Object Storage Tiering Enhancements. Part One
 
 Note that as of the time of writing (mid-April 2025), this functionality may
 not yet be in a Ceph Squid release, but will appear in Tentacle and possibly a
@@ -37,8 +37,8 @@ economical storage.
 In addition to local tiering, Ceph offers policy-based data archival and
 retrieval capabilities that integrate with S3-compatible platforms for
 off-premises data management. Organizations can use this feature to
-archive data to cloud-based tiers such as IBM Cloud Object Storage,
-AWS S3, Azure Blob or S3 Tape Endpoints for long-term retention, disaster
+archive data to cloud-based tiers such as AWS S3, Azure Blob, or S3 Tape
+Endpoints for long-term retention, disaster
 recovery, or cost-optimized cold storage. By leveraging policy-based automation,
 Ceph ensures that data is moved to the cloud or other destination based on
 predefined lifecycle rules, enhancing its value in hybrid cloud strategies. 
@@ -80,7 +80,7 @@ transitioned objects to restore them to the Ceph cluster transparently.
 ![](images/t1-3.png)
 
 In this release, we don't support object retrieval from S3 cloud/tape endpoints
-that use the distinct Glacier API, like for example IBM Deep Archive.
+that use the distinct Glacier API.
 This feature enhancement is targeted for the Tentacle release of Ceph.
 
 ### Policy-Based Data Archival Step-by-Step Walkthrough
@@ -88,7 +88,7 @@ This feature enhancement is targeted for the Tentacle release of Ceph.
 In this section, we will configure and set up the Policy-Based Data Archival
 feature of Ceph.  We will discuss using data lifecycle policies to transition
 cold data to a an offsite, cost-effective storage class by archiving it to
-IBM Cloud Object Storage (COS). 
+an S3-compatible cloud object store.
 
 #### Ceph Terminology we will be using
 
@@ -125,7 +125,7 @@ prefixes help target objects based on their key names.
 #### Configuring the Remote Cloud Service for Tiering
 
 First, we configure the remote S3 cloud service as the future destination of
-our on-prem transitioned objects. In our example, we will create an IBM COS
+our on-prem transitioned objects. In our example, we will create a cloud
 bucket named `ceph-s3-tier`.
 
 ![](images/t1-4.png)
@@ -160,7 +160,7 @@ We can verify the available storage classes in the default zone group and placem
 #### Configuring Cloud-S3 Storage Classes with Tier Configurations
 
 Next, we use the `radosgw-admin` command to configure the `cloud-s3` storage
-class with specific parameters from our IBM COS bucket:
+class with specific parameters from our cloud bucket:
 endpoint, region, and account credentials:
 
 ```
@@ -302,11 +302,11 @@ so this object has been successfully transitioned into the S3 cloud provider:
 }
 ```
 
-If we check in IBM COS, using the AWS CLI S3 client, but using the endpoint and
-profile of the IBM COS user, we can see that the objects are available in the
-IBM COS bucket . Due to API limitations, the original object modification
-time and ETag cannot be preserved, but they are stored as metadata attributes
-on the destination objects.
+If we check the cloud service, using the AWS CLI S3 client, but using the
+endpoint and profile of the cloud user, we can see that the objects are
+available in the cloud bucket. Due to API limitations, the original object
+modification time and ETag cannot be preserved, but they are stored as
+metadata attributes on the destination objects.
 
 ```
 aws --profile cos --endpoint https://s3.eu-de.cloud-object-storage.appdomain.cloud s3api head-object --bucket ceph-s3-tier --key databucket/hosts | jq .
@@ -342,8 +342,8 @@ Similar semantics as those of LifecycleExpiration are applied below for versione
 ### Conclusion
 
 This blog covered transitioning cold data to a more cost-effective storage class
-using tiering and lifecycle policies and archiving it to IBM Cloud Object
-Storage (COS). In the next blog, we will explore how to restore archived data
+using tiering and lifecycle policies and archiving it to an S3-compatible cloud
+object store. In the next blog, we will explore how to restore archived data
 to the Ceph cluster when needed. We will introduce the key technical concepts
 and provide detailed configuration steps to help you implement cloud restore,
 ensuring your cold data remains accessible when required.
@@ -355,6 +355,4 @@ visit [this page](https://docs.ceph.com/en/latest/radosgw/placement)
 
 For a related take on directing data to multiple RGW storage classes,
 view [this presentation](https://www.youtube.com/watch?v=m0Ok5X2I5Ps)
-
-The authors would like to thank IBM for supporting the community by facilitating our time to create these posts.
 
