@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-16T05:21+00:00",
+  "generated": "2026-12-17T05:22+00:00",
   "models": {
     "tag_to_announce": {
       "n": 8,
-      "p25": 1,
+      "p25": 2,
       "p50": 2,
       "p75": 4,
       "max": 6
@@ -11,13 +11,13 @@
     "qe_to_announce": {
       "n": 8,
       "p25": 5,
-      "p50": 11,
-      "p75": 20,
-      "max": 45
+      "p50": 8,
+      "p75": 13,
+      "max": 39
     },
     "point_release_gap": {
       "n": 8,
-      "p25": 41,
+      "p25": 46,
       "p50": 52,
       "p75": 72,
       "max": 139
@@ -84,17 +84,17 @@
       "eta": {
         "basis": "QA freeze \u2192 announcement",
         "earliest": "2026-12-19",
-        "likely": "2026-12-25",
-        "latest": "2027-01-03",
+        "likely": "2026-12-22",
+        "latest": "2026-12-27",
         "samples": 8
       },
-      "summary": "Squid 19.2.8 is in QA / release validation: most likely around 2026-12-25 (range 2026-12-19 \u2013 2027-01-03). Umbrella GA was 2026-10-28, so 19.2.8 is expected to be the last squid release and Squid goes EOL with it.",
+      "summary": "Squid 19.2.8 is in QA / release validation: most likely around 2026-12-22 (range 2026-12-19 \u2013 2026-12-27). Umbrella GA was 2026-10-28, so 19.2.8 is expected to be the last squid release and Squid goes EOL with it.",
       "eol": {
         "final_release": "19.2.8",
         "successor": "Umbrella",
-        "likely": "2026-12-25",
-        "earliest": "2026-12-25",
-        "latest": "2027-01-10",
+        "likely": "2026-12-22",
+        "earliest": "2026-12-22",
+        "latest": "2027-01-07",
         "far": false
       }
     },
@@ -110,9 +110,9 @@
       "actual_eol": null,
       "evidence": [
         "Next point release is scheduled 8 weeks after v20.2.5; in practice tentacle releases have been 71 days apart (middle half 50\u201375)",
-        "GitHub milestone v20.2.6: 71/83 PRs merged (12 still open)",
+        "GitHub milestone v20.2.6: 72/83 PRs merged (11 still open)",
         "The v20.2.6 merge window opened 2026-11-11 (community calendar)",
-        "198 commits on the tentacle branch since v20.2.5",
+        "200 commits on the tentacle branch since v20.2.5",
         "releases.yml lists target EOL 2027-06-01; the two-major policy puts it after Vampire GA instead"
       ],
       "links": [
@@ -134,12 +134,12 @@
         "latest": "2027-01-16",
         "samples": 5
       },
-      "summary": "Tentacle 20.2.6 is collecting backports: most likely around 2026-12-28 (range 2026-12-22 \u2013 2027-01-16). Not the last one: Vampire isn't GA yet (expected around 2027-03-31), and tentacle gets one more point release after that. Expect the final release (20.2.8) and EOL around 2027-04-19 (range 2027-04-04 \u2013 2027-05-05).",
+      "summary": "Tentacle 20.2.6 is collecting backports: most likely around 2026-12-28 (range 2026-12-22 \u2013 2027-01-16). Not the last one: Vampire isn't GA yet (expected around 2027-03-31), and tentacle gets one more point release after that. Expect the final release (20.2.8) and EOL around 2027-04-19 (range 2027-04-09 \u2013 2027-05-05).",
       "eol": {
         "final_release": "20.2.8",
         "successor": "Vampire",
         "likely": "2027-04-19",
-        "earliest": "2027-04-04",
+        "earliest": "2027-04-09",
         "latest": "2027-05-05",
         "far": false
       }
@@ -148,50 +148,45 @@
       "name": "umbrella",
       "major": 21,
       "last": {
-        "version": "21.2.0",
-        "date": "2026-10-28"
+        "version": "21.2.1",
+        "date": "2026-12-16"
       },
-      "next": "21.2.1",
+      "next": "21.2.2",
       "target_eol": "2028-06-01",
       "actual_eol": null,
       "evidence": [
-        "Release notes PR ceph.io#1293 opened 2026-12-10",
-        "umbrella-release branch was frozen for QA on 2026-12-14",
-        "GitHub milestone v21.2.1: 113/113 PRs merged",
-        "The v21.2.1 merge window opened 2026-10-28 (community calendar)",
-        "332 commits on the umbrella branch since v21.2.0",
+        "Next point release is scheduled 8 weeks after v21.2.1; in practice umbrella releases have been 52 days apart (middle half 46\u201372)",
+        "GitHub milestone v21.2.2: 1/58 PRs merged (57 still open)",
+        "The v21.2.2 merge window opened 2026-12-09 (community calendar)",
+        "1 commits on the umbrella branch since v21.2.1",
         "releases.yml lists target EOL 2028-06-01; the two-major policy puts it after 23.2.0 GA instead"
       ],
       "links": [
         [
-          "ceph.io#1293",
-          "https://github.com/ceph/ceph.io/pull/1293"
+          "milestone v21.2.2",
+          "https://github.com/ceph/ceph/milestone/50"
         ],
         [
-          "milestone v21.2.1",
-          "https://github.com/ceph/ceph/milestone/45"
-        ],
-        [
-          "v21.2.1 merge window",
-          "https://tracker.ceph.com/issues/82227"
+          "v21.2.2 merge window",
+          "https://tracker.ceph.com/issues/82678"
         ]
       ],
       "note": "",
-      "stage": "qe",
+      "stage": "backports",
       "eta": {
-        "basis": "QA freeze \u2192 announcement",
-        "earliest": "2026-12-15",
-        "likely": "2026-12-21",
-        "latest": "2026-12-30",
+        "basis": "8-week cadence",
+        "likely": "2027-02-10",
+        "earliest": "2027-01-31",
+        "latest": "2027-02-26",
         "samples": 8
       },
-      "summary": "Umbrella 21.2.1 is in QA / release validation: most likely around 2026-12-21 (range 2026-12-15 \u2013 2026-12-30). EOL: after 23.2.0 GA plus one more point release, roughly December 2028.",
+      "summary": "Umbrella 21.2.2 is collecting backports: most likely around 2027-02-10 (range 2027-01-31 \u2013 2027-02-26). EOL: after 23.2.0 GA plus one more point release, roughly December 2028.",
       "eol": {
         "final_release": "21.2.14",
         "successor": "23.2.0",
-        "likely": "2028-12-18",
+        "likely": "2028-12-13",
         "earliest": "2028-12-03",
-        "latest": "2029-02-28",
+        "latest": "2029-02-23",
         "far": true
       }
     },
