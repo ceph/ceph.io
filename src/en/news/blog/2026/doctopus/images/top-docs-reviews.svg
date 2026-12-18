@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 460" width="560" height="460" role="img" font-family='system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif'>
+<title>Docs pull requests reviewed</title>
+<desc>Top 10 reviewers of other people&#x27;s docs PRs, PRs opened January 1 to December 14, 2026. Anthony D&#x27;Atri (anthonyeleven): 712; Emmanuel Ameh (eameh-LF): 199; Ville Ojamo (bluikko): 149; Patrick Donnelly (batrick): 118; Ilya Dryomov (idryomov): 93; Casey Bodley (cbodley): 90; Adam Emerson (adamemerson): 73; Yuval Lifshitz (yuvalif): 68; Venky Shankar (vshankar): 57; Kefu Chai (tchaikov): 50.</desc>
+<rect width="560" height="460" fill="#ffffff"/>
+<text x="16" y="32" font-size="19" font-weight="600" fill="#0b0b0b">Docs pull requests reviewed</text>
+<text x="16" y="56" font-size="14" fill="#52514e">Top 10 reviewers of other people&#x27;s docs PRs</text>
+<text x="16" y="76" font-size="14" fill="#52514e">PRs opened January 1 to December 14, 2026</text>
+<text x="156" y="122.0" font-size="14" text-anchor="end" fill="#0b0b0b">Anthony D&#x27;Atri</text>
+<path d="M168,107.0h318.0a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-318.0z" fill="#2a78d6"/>
+<text x="498.0" y="122.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">712</text>
+<text x="156" y="156.0" font-size="14" text-anchor="end" fill="#0b0b0b">Emmanuel Ameh</text>
+<path d="M168,141.0h86.0a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-86.0z" fill="#2a78d6"/>
+<text x="266.0" y="156.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">199</text>
+<text x="156" y="190.0" font-size="14" text-anchor="end" fill="#0b0b0b">Ville Ojamo</text>
+<path d="M168,175.0h63.4a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-63.4z" fill="#2a78d6"/>
+<text x="243.4" y="190.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">149</text>
+<text x="156" y="224.0" font-size="14" text-anchor="end" fill="#0b0b0b">Patrick Donnelly</text>
+<path d="M168,209.0h49.4a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-49.4z" fill="#2a78d6"/>
+<text x="229.4" y="224.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">118</text>
+<text x="156" y="258.0" font-size="14" text-anchor="end" fill="#0b0b0b">Ilya Dryomov</text>
+<path d="M168,243.0h38.1a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-38.1z" fill="#2a78d6"/>
+<text x="218.1" y="258.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">93</text>
+<text x="156" y="292.0" font-size="14" text-anchor="end" fill="#0b0b0b">Casey Bodley</text>
+<path d="M168,277.0h36.7a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-36.7z" fill="#2a78d6"/>
+<text x="216.7" y="292.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">90</text>
+<text x="156" y="326.0" font-size="14" text-anchor="end" fill="#0b0b0b">Adam Emerson</text>
+<path d="M168,311.0h29.0a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-29.0z" fill="#2a78d6"/>
+<text x="209.0" y="326.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">73</text>
+<text x="156" y="360.0" font-size="14" text-anchor="end" fill="#0b0b0b">Yuval Lifshitz</text>
+<path d="M168,345.0h26.8a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-26.8z" fill="#2a78d6"/>
+<text x="206.8" y="360.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">68</text>
+<text x="156" y="394.0" font-size="14" text-anchor="end" fill="#0b0b0b">Venky Shankar</text>
+<path d="M168,379.0h21.8a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-21.8z" fill="#2a78d6"/>
+<text x="201.8" y="394.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">57</text>
+<text x="156" y="428.0" font-size="14" text-anchor="end" fill="#0b0b0b">Kefu Chai</text>
+<path d="M168,413.0h18.6a4,4 0 0 1 4,4v12a4,4 0 0 1 -4,4h-18.6z" fill="#2a78d6"/>
+<text x="198.6" y="428.0" font-size="14" font-variant-numeric="tabular-nums" fill="#52514e">50</text>
+<line x1="168" y1="104" x2="168" y2="436" stroke="#c3c2b7" stroke-width="1"/>
+</svg>
