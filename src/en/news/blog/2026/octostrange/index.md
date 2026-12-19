@@ -25,11 +25,11 @@ What follows is a **vision** and an early working prototype — *not* something 
 
 Correctness in Ceph depends on multi-object and cross-daemon state machines: RGW coordinating head objects, tails, sharded bucket indices, object logical head (OLH) logs, and garbage collection queues; identity access management coordinating entity info and account omaps; CephFS coordinating client caches and metadata service capabilities/leases; RBD coordinating layered clone chains, snapshots, object maps, and exclusive-lock watches; and OSDs coordinating multi-interval peering, read leases, and recovery reservations. Human eyeballs are great at local control flow and null checks, but terrible at mentally enumerating three-way concurrent interleavings, mid-transaction `SIGKILL` crashes, or two individually sound PRs that corrupt data when stacked together.
 
-To quantify that gap, I audited 135 closed Ceph Redmine RGW bugs (108 production C++ defects after excluding 27 non-production items). They split evenly: 54 ordinary C++ bugs (parsing, codecs, CLI, logging) and 54 multi-step protocol bugs. Yet their hidden lifetimes on `main` looked nothing alike:
+To quantify that gap across Ceph rather than singling out any one subsystem, I audited **307 time-stratified closed Redmine Bug fixes (2022–2026)** across **OSD/RADOS/Messenger, CephFS, RBD, and RGW** (**276 production C++ defects** after excluding 31 build, perf, or cleanup chores — 150 ordinary C++ bugs and 126 multi-step protocol/state-machine bugs) alongside our live-confirmed P-model trackers on `main`:
 
-![All bugs are not shallow: horizontal bar chart comparing median and maximum hidden lifetimes on Ceph main across non-protocol C++ bugs, all RGW protocol census bugs, mature P-model trackers, and modeled-domain census bugs](images/bug-age-chart.svg)
+![All bugs are not shallow: horizontal bar chart comparing median and maximum hidden lifetimes on Ceph main across closed 2022-2026 Redmine Bug fixes in RGW, CephFS, RBD, and OSD/RADOS/Messenger and newly discovered live-confirmed P-model trackers across Objecter, RGW and Classic OSD peering, Messenger v2, and RBD](images/bug-age-chart.svg)
 
-Even before coding agents multiplied PR volume, protocol races inside our modeled RGW domains hid on `main` **2.6× longer** than ordinary C++ bugs (**median 7.25 years** vs. **2.76 years**; **5.47 years** across all 54 protocol bugs, max **15.07 years**). Newly discovered defects in mature subsystems showed the same long tail — a **median of 6.69 years**, and up to **16.97 years** when checked against AWS's published Smithy S3 spec.
+This is not an RGW-specific quirk — it is a universal property of distributed storage protocols. Across all four mature subsystems, closed protocol bugs hid on `main` for a **4.2–5.2 year median** (**OSD/RADOS/Msg 5.15y**, **2.8×** ordinary C++'s **1.86y**, max **15.9y**; **RBD 4.53y**, max **9.6y**; **CephFS 4.43y**, max **19.1y**; **RGW 4.18y**, **2.1×** ordinary C++'s **2.00y**, reaching **5.47y** all-protocol / **7.25y** modeled-domain in a deeper 135-bug RGW census). Newly discovered live-confirmed P-model trackers on `main` show the exact same long tail across every mature subsystem we modeled — **Objecter (6.57y median, 15.4y max)**, **RGW & Classic OSD peering (6.69y median, 14.6y max; 16.97y w/ AWS Smithy)**, **Messenger v2 (7.50y median, 8.4y max — back to msgr2's 2019 introduction)**, and **RBD (7.95y median, 14.3y max)**.
 
 ## Fighting fire with fire: the goalkeeper vision
 
@@ -51,7 +51,7 @@ The same asymmetry governs code contributions. We can't prove a Ceph patch is co
 
 To be blunt about what OctoStrange is *not*:
 
-- **Not a silver bullet:** half of RGW bugs aren't protocol bugs at all, and bounded model checking finds low-depth races rather than giving unbounded proofs.
+- **Not a silver bullet:** roughly half of production bugs across Ceph (150/276 in our 4-subsystem census) aren't protocol bugs at all, and bounded model checking finds low-depth races rather than giving unbounded proofs.
 - **Not a replacement for Teuthology, unit tests, or human review:** the coding agent is never trusted as an oracle, and OctoStrange never auto-pushes commits or posts GitHub comments.
 - **Not immune to false alarms on its own:** abstract models *do* cry wolf whenever they omit a real C++ lock or atomic RADOS op — which is why live verification against real C++ is baked into the loop.
 
