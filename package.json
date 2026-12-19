@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "description": "Static site for www.ceph.io",
   "scripts": {
+    "test:blog-search": "node --test test/blog-search-query.test.mjs",
     "assets": "node scripts/images.js",
     "css": "postcss src/css/main.css --output dist/css/main.css",
     "js": "rollup --config",
