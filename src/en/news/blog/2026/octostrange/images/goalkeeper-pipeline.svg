@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1220 504" width="1220" height="504" role="img" aria-labelledby="gk-title gk-desc">
   <title id="gk-title">OctoStrange Goalkeeper Pipeline</title>
-  <desc id="gk-desc">Six-stage OctoStrange goalkeeper pipeline: incoming PR stream into Risk Classify and Sibling Sweep with a 92 to 93 percent zero-cost fast-path bypass, into the witness-gated Agentic CEGAR loop over 14 P models, into a domain-partitioned FIFO merge queue with head-of-line oracle validation, into scarce human review, closing via Post-Merge Sync with 543 anchors back into the queue and baseline models.</desc>
+  <desc id="gk-desc">Six-stage OctoStrange goalkeeper pipeline: incoming PR stream into Risk Classify and Sibling Sweep with a 92 to 93 percent zero-cost fast-path bypass, into the witness-gated Agentic CEGAR loop over 16 P models, into a domain-partitioned FIFO merge queue with head-of-line oracle validation, into scarce human review, closing via Post-Merge Sync with 921 anchors back into the queue and baseline models.</desc>
   <defs>
     <marker id="arr-slate" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#334155"/></marker>
     <marker id="arr-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#15803D"/></marker>
@@ -19,11 +19,11 @@
   <text x="79.0" y="162.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#475569">git diff + open PRs</text>
   <rect x="166" y="104" width="166" height="78" rx="7" fill="#EFF6FF" stroke="#1E3A8A" stroke-width="1.6"/>
   <text x="249.0" y="131.8" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">1. Classify &amp; Sweep</text>
-  <text x="249.0" y="148.8" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#475569">18 domains · siblings.py</text>
+  <text x="249.0" y="148.8" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#475569">20 domains · siblings.py</text>
   <text x="249.0" y="161.8" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#475569">Open-PR collision cluster</text>
   <rect x="390" y="104" width="170" height="78" rx="7" fill="#EFF6FF" stroke="#1E3A8A" stroke-width="1.6"/>
   <text x="475.0" y="131.8" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">2. Agentic Model Extend</text>
-  <text x="475.0" y="148.8" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#475569">14 P models (66.7k LOC)</text>
+  <text x="475.0" y="148.8" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#475569">16 P models (87.8k LOC)</text>
   <text x="475.0" y="161.8" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#475569">Compile + Prefix Gates</text>
   <rect x="638" y="104" width="198" height="78" rx="7" fill="#EFF6FF" stroke="#1E3A8A" stroke-width="1.6"/>
   <text x="737.0" y="131.8" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">3. Imagine 14M Futures</text>
@@ -51,7 +51,7 @@
   <text x="737.0" y="285.8" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#475569">Witness Soundness Gate</text>
   <rect x="886" y="228" width="168" height="78" rx="7" fill="#EFF6FF" stroke="#1E3A8A" stroke-width="1.6"/>
   <text x="970.0" y="255.8" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">6. Post-Merge Sync</text>
-  <text x="970.0" y="272.8" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#475569">baseline.yaml · 543 anchors</text>
+  <text x="970.0" y="272.8" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#475569">baseline.yaml · 921 anchors</text>
   <text x="970.0" y="285.8" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#475569">Anti-Weakening Gate</text>
   <rect x="640" y="368" width="194" height="66" rx="7" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.6"/>
   <text x="737.0" y="389.8" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#B91C1C">Reject Before Human</text>
