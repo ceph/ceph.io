@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T05:21+00:00",
+  "generated": "2026-12-20T05:21+00:00",
   "models": {
     "tag_to_announce": {
       "n": 8,
@@ -130,11 +130,11 @@
       "eta": {
         "basis": "8-week cadence",
         "likely": "2026-12-28",
-        "earliest": "2026-12-24",
+        "earliest": "2026-12-25",
         "latest": "2027-01-16",
         "samples": 5
       },
-      "summary": "Tentacle 20.2.6 is collecting backports: most likely around 2026-12-28 (range 2026-12-24 \u2013 2027-01-16). Not the last one: Vampire isn't GA yet (expected around 2027-03-31), and tentacle gets one more point release after that. Expect the final release (20.2.8) and EOL around 2027-04-19 (range 2027-04-09 \u2013 2027-05-05).",
+      "summary": "Tentacle 20.2.6 is collecting backports: most likely around 2026-12-28 (range 2026-12-25 \u2013 2027-01-16). Not the last one: Vampire isn't GA yet (expected around 2027-03-31), and tentacle gets one more point release after that. Expect the final release (20.2.8) and EOL around 2027-04-19 (range 2027-04-09 \u2013 2027-05-05).",
       "eol": {
         "final_release": "20.2.8",
         "successor": "Vampire",
