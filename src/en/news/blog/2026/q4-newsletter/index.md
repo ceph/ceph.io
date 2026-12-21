@@ -1,6 +1,6 @@
 ---
 title: "Ceph Q4 2026 Newsletter"
-date: "2026-12-22"
+date: "2026-12-21"
 author: "Anthony Middleton"
 image: "images/newsletter-header.png"
 tags:
