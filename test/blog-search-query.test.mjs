@@ -24,6 +24,12 @@ test('searches URLs and unknown field names as text', () => {
   }
 });
 
+test('matches capitalized words in queries Lunr cannot parse', () => {
+  for (const query of ['https://Ceph.io', 'RBD:Storage']) {
+    assert.ok(searchBlog(index, query).some(result => result.ref === '1'));
+  }
+});
+
 test('propagates errors unrelated to query syntax', () => {
   const failure = new Error('index unavailable');
   assert.throws(() => searchBlog({ search() { throw failure; } }, 'ceph'), failure);
