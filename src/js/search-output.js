@@ -1,4 +1,5 @@
 import lunr from 'lunr';
+import { searchBlog } from './blog-search-query.mjs';
 import articleCard from '../_11ty/shortcodes/ArticleCard.js';
 import translations from '../_data/i18n';
 import htmlSafety from '../_11ty/filters/htmlSafety.js';
@@ -41,7 +42,7 @@ const SearchOutput = {
     }
 
     function search(lunrIndex, searchOutput) {
-      let searchResults = lunrIndex.search(query);
+      const searchResults = searchBlog(lunrIndex, query);
 
       searchResults.forEach(result => {
         result.image = searchOutput[result.ref].image;
