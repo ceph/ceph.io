@@ -27,12 +27,12 @@ and community news.
 - **Speakers receive confirmation of acceptance:** TBD
 - **Schedule Announcement:** TBD
 - **Registration Opens:** TBD
-- **Event Date:** Febuary 25, 2027
+- **Event Date:** February 25, 2027
 
 <br />
 
 ## Schedule
-### Febuary 25, 2027
+### February 25, 2027
 <table>
   <thead>
     <tr>
