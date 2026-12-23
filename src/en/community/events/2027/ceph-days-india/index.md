@@ -13,20 +13,21 @@ tags:
 
 ### Get Ready for Ceph Days India 2027!
 
-Join us for a full day dedicated to the transformative power of Ceph and the thriving community for out first 
-Ceph event in Bangalore!
+Join us for a full day dedicated to the transformative power of Ceph and the thriving Ceph community in India!
 
 Engage with the expert Ceph team, customers, and partners to discuss the latest in the Ceph project, improvements,
 and community news.
 
 
+<a class="button" href="https://docs.google.com/forms/d/e/1FAIpQLSdBAUrYC3fGQJaEdNNpJh-QgmMwX5GBztC3Oi2Nfk_bBhaPWw/viewform">Submit a Talk</a>
+
 ## Important Dates
 
-- **CFP Opens:** TBD
-- **CFP Closes:** TBD 
-- **Speakers receive confirmation of acceptance:** TBD
-- **Schedule Announcement:** TBD
-- **Registration Opens:** TBD
+- **CFP Opens:** 2026-12-28
+- **CFP Closes:** 2027-01-18
+- **Speakers receive confirmation of acceptance:** 2027-01-27
+- **Schedule Announcement:** 2027-02-01
+- **Registration Opens:** 2027-02-01
 - **Event Date:** February 25, 2027
 
 <br />
@@ -42,6 +43,7 @@ and community news.
       <th style="width:15%;">Speaker(s)</th>
       <th style="width:15%;">Speaker's Title</th>
     </tr>
+  </thead>
   <tbody>
     <tr>
       <td>TBD</td>
@@ -51,7 +53,6 @@ and community news.
       <td>TBD</td>
     </tr>
   </tbody>
-  </thead>
 </table>
  
  
