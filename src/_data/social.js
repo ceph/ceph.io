@@ -1,6 +1,6 @@
 module.exports = {
   twitter: 'ceph',
-  youtube: 'UCno-Fry25FJ7B4RycCxOtfw',
+  youtube: 'Cephstorage',
   linkedin: 'ceph',
   bluesky: 'ceph.io',
   reddit: 'ceph',
