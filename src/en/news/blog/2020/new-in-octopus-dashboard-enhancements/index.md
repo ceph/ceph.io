@@ -10,6 +10,8 @@ tags:
 
 [Ceph Dashboard](https://docs.ceph.com/docs/master/mgr/dashboard/) is a built-in web-based management and monitoring application that is part of the open source Ceph distribution.
 
+_Looking for the current Ceph Dashboard? See the [Ceph Dashboard Overview in Umbrella](/en/news/blog/2026/ceph-dashboard-overview/)._
+
 Like in previous Ceph releases, the Dashboard developer community has been very active in adding new features and improving existing functionality.
 
 In this article, I'd like to cover the most noteworthy overall user interface enhancements that hopefully help to make the Dashboard easier to use as well as talk about some new features related to the Dashboard's built-in user management.

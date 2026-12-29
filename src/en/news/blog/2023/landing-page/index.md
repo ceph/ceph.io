@@ -12,6 +12,8 @@ tags:
 
 Ceph Dashboard is a web-based management and monitoring application through which you can inspect and control various aspects and resources within a Ceph cluster. It is implemented as a Ceph Manager Daemon module and it is an integral part of it. Learn more about it [here](https://docs.ceph.com/en/quincy/mgr/dashboard/#overview).
 
+_Looking for the current Ceph Dashboard? See the [Ceph Dashboard Overview in Umbrella](/en/news/blog/2026/ceph-dashboard-overview/)._
+
 The landing page of Ceph Dashboard serves as the home page and features metrics such as the overall cluster status, performance, and capacity. It provides real-time updates on any changes in the cluster and allows quick access to other sections of the dashboard.
 
 As the Ceph Dashboard adds new features and capabilities, the landing page has been updated to keep pace. We are excited to present the latest version of the landing page:

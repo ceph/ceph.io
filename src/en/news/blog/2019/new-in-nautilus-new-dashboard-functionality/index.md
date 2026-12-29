@@ -6,6 +6,8 @@ author: "lenz"
 
 The [Ceph Dashboard shipped with Ceph Mimic](https://ceph.com/community/mimic-new-ceph-manager-dashboard/) was the first step in replacing the original read-only dashboard with a more flexible and extensible architecture and adding management functionality derived from the [openATTIC](https://openattic.org/) project.
 
+_Looking for the current Ceph Dashboard? See the [Ceph Dashboard Overview in Umbrella](/en/news/blog/2026/ceph-dashboard-overview/)._
+
 One goal for the team working on the dashboard for Ceph Nautilus was to reach feature parity with openATTIC, and we’re quite happy to report that we’ve achieved and exceeded that goal!
 
 Infact, the Dashboard in Nautilus has gained so many new features that I plan to cover them in separate blog posts: this one will go over the new functionality specific to making the dashboard more “enterprise-ready”, while another one will explain the new Ceph management features provided by the Dashboard in more detail.

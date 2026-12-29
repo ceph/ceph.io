@@ -10,6 +10,8 @@ tags:
 
 This is a follow-up to my previous blog post "[New in Octopus: Dashboard Enhancements](https://ceph.io/community/new-in-octopus-dashboard-enhancements/)" in which I highlighted some of the added and enhanced functionality related to Ceph Dashboard itself.
 
+_Looking for the current Ceph Dashboard? See the [Ceph Dashboard Overview in Umbrella](/en/news/blog/2026/ceph-dashboard-overview/)._
+
 In this post I'd like to focus on the Ceph-specific new management features that have been added to the Dashboard during the Ceph Octopus development cycle.
 
 One of the biggest improvements and new features in Ceph Octopus are likely [cephadm and the orchestrator integration](https://ceph.io/ceph-management/introducing-cephadm/). Starting with this Ceph release, it is now possible to deploy individual Ceph services like OSDs, Rados Gateway or iSCSI using Docker containers. This way, cephadm significantly simplifies the cluster deployment and management of services.

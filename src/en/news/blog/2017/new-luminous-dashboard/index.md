@@ -8,6 +8,8 @@ tags:
 
 The Ceph manager service (ceph-mgr) was introduced in the Kraken release, and in Luminous it has been extended with a number of new python modules. One of these is a simple monitoring web page, simply called \`dashboard\`.
 
+_Looking for the current Ceph Dashboard? See the [Ceph Dashboard Overview in Umbrella](/en/news/blog/2026/ceph-dashboard-overview/)._
+
 ### Enabling the dashboard module
 
 The dashboard module is included in the ceph-mgr package, so if you've upgraded to Luminous then you already have it! Enabling the dashboard is done with a single command:
