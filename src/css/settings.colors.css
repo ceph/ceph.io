@@ -98,6 +98,24 @@
   --color-youtube-red-hsl: var(--color-youtube-red-h), var(--color-youtube-red-s), var(--color-youtube-red-l);
   --color-youtube-red: hsl(var(--color-youtube-red-hsl));
 
+  --color-linkedin-blue-h: 210;
+  --color-linkedin-blue-s: 90%;
+  --color-linkedin-blue-l: 40%;
+  --color-linkedin-blue-hsl: var(--color-linkedin-blue-h), var(--color-linkedin-blue-s), var(--color-linkedin-blue-l);
+  --color-linkedin-blue: hsl(var(--color-linkedin-blue-hsl));
+
+  --color-bluesky-blue-h: 211;
+  --color-bluesky-blue-s: 99%;
+  --color-bluesky-blue-l: 53%;
+  --color-bluesky-blue-hsl: var(--color-bluesky-blue-h), var(--color-bluesky-blue-s), var(--color-bluesky-blue-l);
+  --color-bluesky-blue: hsl(var(--color-bluesky-blue-hsl));
+
+  --color-reddit-orange-h: 16;
+  --color-reddit-orange-s: 100%;
+  --color-reddit-orange-l: 50%;
+  --color-reddit-orange-hsl: var(--color-reddit-orange-h), var(--color-reddit-orange-s), var(--color-reddit-orange-l);
+  --color-reddit-orange: hsl(var(--color-reddit-orange-hsl));
+
   /* ceph */
   --color-ceph-grey-h: 208;
   --color-ceph-grey-s: 11%;
