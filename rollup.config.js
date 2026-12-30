@@ -1,7 +1,7 @@
 import { nodeResolve as resolve } from '@rollup/plugin-node-resolve';
 import commonjs from '@rollup/plugin-commonjs';
 import babel from '@rollup/plugin-babel';
-import { terser } from 'rollup-plugin-terser';
+import terser from '@rollup/plugin-terser';
 
 const srcDir = `./src/js/`;
 const distDir = 'dist/js/';
@@ -12,6 +12,7 @@ const commonjsOptions = {
     './src/_11ty/filters/formatDate.js',
     './src/_11ty/filters/getSingleDigitFromDate.js',
     './src/_11ty/filters/truncate.js',
+    './src/_11ty/filters/htmlSafety.js',
     './src/_11ty/shortcodes/ArticleCard.js',
   ],
   transformMixedEsModules: true,
@@ -64,4 +65,6 @@ export default [
   setupBuild(pluginsES5(), 'main.js', 'bundle-main.js'),
   setupBuild(pluginsES(), 'search.js', 'bundle-search.mjs'),
   setupBuild(pluginsES5(), 'search.js', 'bundle-search.js'),
+  setupBuild(pluginsES(), 'landscape-embed.js', 'bundle-landscape-embed.mjs'),
+  setupBuild(pluginsES5(), 'landscape-embed.js', 'bundle-landscape-embed.js'),
 ];

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 356" width="900" height="356" role="img" aria-labelledby="sp-title sp-desc">
+  <title id="sp-title">Deterministic SyncPoint Latch and Mechanical CEGAR Soundness Gate</title>
+  <desc id="sp-desc">Diagram showing two concurrent Ceph requests synchronized deterministically by a SyncPoint dependency edge rather than sleep, flushing witness.jsonl into a mechanical CEGAR soundness gate with three outcomes: ENFORCED with bug confirmed, ENFORCED or LOCK_BLOCKED with invariant held approving PSrc refinement, and UNREACHED blocking refinement.</desc>
+  <defs>
+    <marker id="sp-arr-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#15803D"/></marker>
+    <marker id="sp-arr-slate" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#334155"/></marker>
+    <marker id="sp-arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1E3A8A"/></marker>
+  </defs>
+  <rect x="1" y="1" width="898" height="354" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="24" y="32" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0F172A">Deterministic SyncPoint Latches &amp; Witness Soundness Gate</text>
+  <text x="24" y="51" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">Eliminating the sleep() ambiguity: CEGAR only refines a P model when witness.jsonl proves the exact interleaving executed.</text>
+  <rect x="24" y="68" width="464" height="264" rx="9" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.3"/>
+  <text x="40" y="90" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#0F172A">1. Live vstart Execution (sync.plan)</text>
+  <text x="40" y="106" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#1E3A8A">dep rgw_olh_after_set -&gt; rgw_write_meta_before_head#1</text>
+  <text x="40" y="138" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#0F172A">Request A</text>
+  <text x="40" y="152" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#64748B">set_olh()</text>
+  <line x1="126" y1="142" x2="464" y2="142" stroke="#94A3B8" stroke-width="2" marker-end="url(#sp-arr-slate)"/>
+  <circle cx="336" cy="142" r="6" fill="#15803D" stroke="#FFFFFF" stroke-width="2"/>
+  <rect x="272" y="114" width="128" height="20" rx="4" fill="#F0FDF4" stroke="#15803D" stroke-width="1"/>
+  <text x="336" y="127.5" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.8" font-weight="600" fill="#15803D">rgw_olh_after_set</text>
+  <text x="40" y="220" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#0F172A">Request B</text>
+  <text x="40" y="234" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#64748B">write_meta() #1</text>
+  <line x1="126" y1="224" x2="212" y2="224" stroke="#94A3B8" stroke-width="2"/>
+  <rect x="212" y="213" width="124" height="22" rx="5" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="4 2"/>
+  <text x="274" y="227.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#B45309">Parked (waited_ms)</text>
+  <line x1="336" y1="224" x2="464" y2="224" stroke="#1E3A8A" stroke-width="2.2" marker-end="url(#sp-arr-blue)"/>
+  <circle cx="212" cy="224" r="5" fill="#B45309" stroke="#FFFFFF" stroke-width="1.5"/>
+  <circle cx="336" cy="224" r="5.5" fill="#1E3A8A" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text x="274" y="251" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#475569">Yields cooperatively (optional_yield / seastar::future)</text>
+  <line x1="336" y1="149" x2="336" y2="216" stroke="#15803D" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#sp-arr-green)"/>
+  <rect x="346" y="170" width="114" height="22" rx="4" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="1"/>
+  <text x="403" y="184.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#15803D">Signal -&gt; Unblock</text>
+  <rect x="40" y="274" width="432" height="44" rx="6" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.2"/>
+  <text x="54" y="292" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1E3A8A">Flushed JSONL Witness (witness.jsonl)</text>
+  <text x="54" y="308" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.5" fill="#334155">{"point":"write_meta_before_head#1","waited_ms":8,"status":"ENFORCED"}</text>
+  <line x1="488" y1="200" x2="556" y2="200" stroke="#1E3A8A" stroke-width="2" marker-end="url(#sp-arr-blue)"/>
+  <text x="522" y="186" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="700" fill="#1E3A8A">witness</text>
+  <text x="522" y="216" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" fill="#475569">grade</text>
+  <rect x="560" y="68" width="316" height="264" rx="9" fill="#EFF6FF" fill-opacity="0.45" stroke="#93C5FD" stroke-width="1.3"/>
+  <text x="576" y="90" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#1E3A8A">2. Mechanical CEGAR Soundness Gate</text>
+  <rect x="576" y="104" width="284" height="64" rx="7" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.6"/>
+  <text x="718.0" y="124.8" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#B91C1C">ENFORCED + Bug Fired -&gt; CONFIRMED_BUG</text>
+  <text x="718.0" y="141.8" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#475569">Exact trace ran (0 timeouts) &amp; broke invariant.</text>
+  <text x="718.0" y="154.8" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#475569">Bounce PR with repro.py &amp; review draft.</text>
+  <rect x="576" y="180" width="284" height="64" rx="7" fill="#F0FDF4" stroke="#15803D" stroke-width="1.6"/>
+  <text x="718.0" y="200.8" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#15803D">ENFORCED / LOCK_BLOCKED + Held</text>
+  <text x="718.0" y="217.8" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#475569">C++ guard or real mutex stopped the race.</text>
+  <text x="718.0" y="230.8" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#475569">Approve MODEL_REFINE (tighten PSrc only).</text>
+  <rect x="576" y="256" width="284" height="64" rx="7" fill="#FFFBEB" stroke="#B45309" stroke-width="1.6"/>
+  <text x="718.0" y="276.8" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#B45309">UNREACHED / NO_WITNESS -&gt; Block Refine</text>
+  <text x="718.0" y="293.8" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#475569">Hooks or faults never executed on cluster.</text>
+  <text x="718.0" y="306.8" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#475569">Route to INJECTOR_TUNE; never weaken model.</text>
+</svg>

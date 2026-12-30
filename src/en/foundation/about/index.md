@@ -13,21 +13,21 @@ order: 1
 The Ceph Foundation is made up key commercial, government, and
 educational stakeholders who pool financial resources and collaborate
 in investment, development, marketing, and community events for the
-Ceph open source project.  The Ceph Foundation is organized under the
+Ceph open source project. The Ceph Foundation is organized under the
 Linux Foundation and serves both as a resource for the Ceph community
 as a point of coordination and collaboration among key industry and
 community members.
 
 Ceph stays true to its open source philosophy and roots by leaving
-technical development in the hands of the developer community.  The
-technical direction of Ceph is handled by the [Ceph Leadership
-Team](https://docs.ceph.com/en/latest/governance/#ceph-leadership-team)
-(CLT).
+technical development in the hands of the developer community. The
+technical direction of Ceph is handled by the [Ceph Steering
+Committee](https://docs.ceph.com/en/latest/governance/#ceph-steering-committee)
+(CSC).
 
 ### Ceph Foundation Membership
 
 Membership in the Ceph Foundation is tiered: Silver, Gold, Platinum, Diamond,
-and Associate.  There are many benefits to belonging to The Ceph Foundation,
+and Associate. There are many benefits to belonging to The Ceph Foundation,
 detailed here:
 
 [See the benefits](../member-benefits/)
@@ -58,6 +58,9 @@ The Ceph Foundation Board is responsible for:
 - Coordinating combined marketing activities surrounding the Ceph.
 - Meeting regularly to discuss Foundation activities, the status of the Ceph project, and overall project strategy.
 - Voting on any decisions or matters before the board.
+
+Summaries of Governing Board meetings are published on the [Board
+meeting summaries](../board-meetings/) page.
 
 The Ceph Foundation is organized under the umbrella of the Linux
 Foundation, who provides financial, logistical, and other support
@@ -136,6 +139,7 @@ documentation.
   <summary>Q: What is the difference between Membership tiers?</summary>
 
 The Membership benefits are detailed [here](../member-benefits/).
+
 </details>
 
 <details>

@@ -56,7 +56,7 @@ All v0.94.x Hammer users are strongly encouraged to upgrade.
 - mon: PaxosService: call post\_refresh() instead of post\_paxos\_update() ([issue#11470](http://tracker.ceph.com/issues/11470), [pr#5359](http://github.com/ceph/ceph/pull/5359), Joao Eduardo Luis)
 - mon: pgmonitor: wrong at/near target max“ reporting ([issue#12401](http://tracker.ceph.com/issues/12401), [pr#5370](http://github.com/ceph/ceph/pull/5370), huangjun)
 - mon: register\_new\_pgs() should check ruleno instead of its index ([issue#12210](http://tracker.ceph.com/issues/12210), [pr#5377](http://github.com/ceph/ceph/pull/5377), Xinze Chi)
-- mon: Show osd as NONE in ceph osd map <pool> <object> output ([issue#11820](http://tracker.ceph.com/issues/11820), [pr#5376](http://github.com/ceph/ceph/pull/5376), Shylesh Kumar)
+- mon: Show osd as NONE in ceph osd map \<pool\> \<object\> output ([issue#11820](http://tracker.ceph.com/issues/11820), [pr#5376](http://github.com/ceph/ceph/pull/5376), Shylesh Kumar)
 - mon: the output is wrong when runing ceph osd reweight ([issue#12251](http://tracker.ceph.com/issues/12251), [pr#5372](http://github.com/ceph/ceph/pull/5372), Joao Eduardo Luis)
 - osd: allow peek\_map\_epoch to return an error ([issue#13060](http://tracker.ceph.com/issues/13060), [pr#5892](http://github.com/ceph/ceph/pull/5892), Sage Weil)
 - osd: cache agent is idle although one object is left in the cache ([issue#12673](http://tracker.ceph.com/issues/12673), [pr#5765](http://github.com/ceph/ceph/pull/5765), Loic Dachary)

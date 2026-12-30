@@ -7,30 +7,31 @@ const OffCanvas = {
     const menu_close = header.querySelector('[data-menu-close]');
     const mediaQueryList = window.matchMedia('(max-width: 63.9375em)');
 
-    function toggleMenu() {
-      menu_open.addEventListener('click', e => {
-        header.classList.add('site-header--opened');
-        menu.setAttribute('aria-hidden', 'false');
-        html.classList.add('no-scroll');
-        e.preventDefault();
-      });
+    function openMenu(e) {
+      header.classList.add('site-header--opened');
+      menu.setAttribute('aria-hidden', 'false');
+      html.classList.add('no-scroll');
+      e.preventDefault();
+    }
 
-      menu_close.addEventListener('click', e => {
-        header.classList.remove('site-header--opened');
-        menu.setAttribute('aria-hidden', 'true');
-        html.classList.remove('no-scroll');
-        e.preventDefault();
-      });
+    function closeMenu(e) {
+      header.classList.remove('site-header--opened');
+      menu.setAttribute('aria-hidden', 'true');
+      html.classList.remove('no-scroll');
+      e.preventDefault();
     }
 
     function handle_size_change(e) {
       if (e.matches) {
         menu.setAttribute('aria-hidden', 'true');
-        toggleMenu();
+        menu_open.addEventListener('click', openMenu);
+        menu_close.addEventListener('click', closeMenu);
       } else {
         menu.setAttribute('aria-hidden', 'false');
         header.classList.remove('site-header--opened');
         html.classList.remove('no-scroll');
+        menu_open.removeEventListener('click', openMenu);
+        menu_close.removeEventListener('click', closeMenu);
       }
     }
 

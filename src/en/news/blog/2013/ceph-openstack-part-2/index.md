@@ -50,12 +50,14 @@ ceph auth get-key client.volumes | ssh openstack tee client.volumes.key
 
 - - on the compute nodes, add the secret key to `libvirt create a secret.xml file`
 
-cat > secret.xml < <EOF  
-<secret ephemeral='no' private='no'>  
-  <usage type='ceph'>  
-    <name>client.volumes secret</name>  
-  </usage>  
+```
+cat > secret.xml < <EOF
+<secret ephemeral='no' private='no'>
+  <usage type='ceph'>
+    <name>client.volumes secret</name>
+  </usage>
 EOF
+```
 
 - - Generate secret from created secret.xml file , make a note of uuid of secret output
 

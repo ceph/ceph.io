@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 584" width="900" height="584" role="img" aria-labelledby="bug-age-title bug-age-desc">
+  <title id="bug-age-title">All Bugs Are Not Shallow: Hidden Defect Lifetimes Across Ceph Subsystems</title>
+  <desc id="bug-age-desc">Horizontal bar chart comparing median and maximum hidden defect lifetimes on Ceph main across all four core subsystems. In a 2022 to 2026 stratified Redmine Bug census of 276 production C++ fixes: Ordinary C++ baseline across all four subsystems (3.50y median, 11.9y max), RGW protocol bugs (4.18y median, 10.3y max, 2.1x local), CephFS protocol bugs (4.43y median, 19.1y max, 1.3x local), RBD protocol bugs (4.53y median, 9.6y max, 1.1x local), and OSD/RADOS/Msg protocol bugs (5.15y median, 15.9y max, 2.8x local). Newly discovered live-confirmed P-model trackers on main show the same long tail: Objecter (6.57y median, 15.4y max), RGW and Classic OSD peering (6.69y median, 14.6y max), Messenger v2 (7.50y median, 8.4y max), and RBD (7.95y median, 14.3y max).</desc>
+  <rect x="1" y="1" width="898" height="582" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="28" y="34" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0F172A">All Bugs Are Not Shallow: Hidden Lifetimes Across Ceph Subsystems</text>
+  <text x="28" y="53" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">Stratified Redmine Bug census (2022–2026, N = 276 prod C++ fixes) + live-confirmed P-model trackers on main</text>
+  <rect x="276" y="69" width="14" height="10" rx="2" fill="#475569"/>
+  <text x="296" y="78" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#334155">Median age</text>
+  <rect x="376" y="69" width="14" height="10" rx="2" fill="#CBD5E1"/>
+  <text x="396" y="78" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#334155">Max age (years hidden)</text>
+  <line x1="544" y1="74" x2="564" y2="74" stroke="#64748B" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="570" y="78" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#475569">Ordinary C++ median (3.50y)</text>
+  <line x1="276.0" y1="114.0" x2="276.0" y2="312.0" stroke="#94A3B8" stroke-width="1.5"/>
+  <line x1="276.0" y1="348.0" x2="276.0" y2="512.0" stroke="#94A3B8" stroke-width="1.5"/>
+  <text x="276.0" y="528.0" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#64748B">0y</text>
+  <line x1="364.0" y1="114.0" x2="364.0" y2="312.0" stroke="#E2E8F0" stroke-width="1"/>
+  <line x1="364.0" y1="348.0" x2="364.0" y2="512.0" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="364.0" y="528.0" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#64748B">4y</text>
+  <line x1="452.0" y1="114.0" x2="452.0" y2="312.0" stroke="#E2E8F0" stroke-width="1"/>
+  <line x1="452.0" y1="348.0" x2="452.0" y2="512.0" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="452.0" y="528.0" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#64748B">8y</text>
+  <line x1="540.0" y1="114.0" x2="540.0" y2="312.0" stroke="#E2E8F0" stroke-width="1"/>
+  <line x1="540.0" y1="348.0" x2="540.0" y2="512.0" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="540.0" y="528.0" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#64748B">12y</text>
+  <line x1="628.0" y1="114.0" x2="628.0" y2="312.0" stroke="#E2E8F0" stroke-width="1"/>
+  <line x1="628.0" y1="348.0" x2="628.0" y2="512.0" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="628.0" y="528.0" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#64748B">16y</text>
+  <line x1="716.0" y1="114.0" x2="716.0" y2="312.0" stroke="#E2E8F0" stroke-width="1"/>
+  <line x1="716.0" y1="348.0" x2="716.0" y2="512.0" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="716.0" y="528.0" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#64748B">20y</text>
+  <line x1="276.0" y1="512.0" x2="728.0" y2="512.0" stroke="#94A3B8" stroke-width="1.5"/>
+  <line x1="353.0" y1="114.0" x2="353.0" y2="312.0" stroke="#64748B" stroke-width="1.25" stroke-dasharray="4 3"/>
+  <line x1="353.0" y1="348.0" x2="353.0" y2="512.0" stroke="#64748B" stroke-width="1.25" stroke-dasharray="4 3"/>
+  <text x="28" y="102.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.2" fill="#475569">Closed Redmine Bug Census (2022–2026 · N = 276 production C++ fixes across 4 subsystems)</text>
+  <text x="264.0" y="128.0" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.8" font-weight="600" fill="#0F172A">Ordinary C++ Bugs (All 4)</text>
+  <text x="264.0" y="141.5" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#64748B">(n = 150 · CLI, config, parsing, error codes)</text>
+  <rect x="276.0" y="119.0" width="262.5" height="21" rx="4" fill="#CBD5E1"/>
+  <rect x="276.0" y="119.0" width="77.0" height="21" rx="4" fill="#475569"/>
+  <text x="547.5" y="133.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#334155">3.50y / 11.9y</text>
+  <rect x="633.5" y="121.0" width="64" height="17" rx="8.5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="665.5" y="132.8" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#334155">baseline</text>
+  <text x="264.0" y="168.0" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.8" font-weight="600" fill="#0F172A">RGW Protocol Bugs</text>
+  <text x="264.0" y="181.5" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#64748B">(n = 26 · vs. 2.00y ordinary RGW)</text>
+  <rect x="276.0" y="159.0" width="226.4" height="21" rx="4" fill="#BFDBFE"/>
+  <rect x="276.0" y="159.0" width="92.0" height="21" rx="4" fill="#1D4ED8"/>
+  <text x="511.4" y="173.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#1E3A8A">4.18y / 10.3y</text>
+  <rect x="597.4" y="161.0" width="64" height="17" rx="8.5" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1"/>
+  <text x="629.4" y="172.8" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#1E3A8A">2.1× local</text>
+  <text x="264.0" y="208.0" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.8" font-weight="600" fill="#0F172A">CephFS Protocol Bugs</text>
+  <text x="264.0" y="221.5" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#64748B">(n = 29 · vs. 3.47y ordinary CephFS)</text>
+  <rect x="276.0" y="199.0" width="421.1" height="21" rx="4" fill="#BFDBFE"/>
+  <rect x="276.0" y="199.0" width="97.5" height="21" rx="4" fill="#1D4ED8"/>
+  <text x="706.1" y="213.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#1E3A8A">4.43y / 19.1y</text>
+  <rect x="792.1" y="201.0" width="64" height="17" rx="8.5" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1"/>
+  <text x="824.1" y="212.8" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#1E3A8A">1.3× local</text>
+  <text x="264.0" y="248.0" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.8" font-weight="600" fill="#0F172A">RBD Protocol Bugs</text>
+  <text x="264.0" y="261.5" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#64748B">(n = 33 · vs. 4.19y ordinary RBD)</text>
+  <rect x="276.0" y="239.0" width="211.6" height="21" rx="4" fill="#BFDBFE"/>
+  <rect x="276.0" y="239.0" width="99.7" height="21" rx="4" fill="#1D4ED8"/>
+  <text x="496.6" y="253.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#1E3A8A">4.53y / 9.6y</text>
+  <rect x="582.6" y="241.0" width="64" height="17" rx="8.5" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1"/>
+  <text x="614.6" y="252.8" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#1E3A8A">1.1× local</text>
+  <text x="264.0" y="288.0" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.8" font-weight="600" fill="#0F172A">OSD / RADOS / Msg Protocol</text>
+  <text x="264.0" y="301.5" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#64748B">(n = 38 · vs. 1.86y ordinary OSD/Msg)</text>
+  <rect x="276.0" y="279.0" width="350.5" height="21" rx="4" fill="#BFDBFE"/>
+  <rect x="276.0" y="279.0" width="113.3" height="21" rx="4" fill="#1D4ED8"/>
+  <text x="635.5" y="293.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#1E3A8A">5.15y / 15.9y</text>
+  <rect x="721.5" y="281.0" width="64" height="17" rx="8.5" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1"/>
+  <text x="753.5" y="292.8" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#1E3A8A">2.8× local</text>
+  <line x1="28" y1="320.0" x2="872" y2="320.0" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="28" y="336.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.2" fill="#475569">Newly Discovered Live-Confirmed P-Model Trackers on main (conservative git blame)</text>
+  <text x="264.0" y="362.0" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.8" font-weight="600" fill="#0F172A">Objecter (src/osdc)</text>
+  <text x="264.0" y="375.5" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#64748B">(n = 15 · #84652–#84688)</text>
+  <rect x="276.0" y="353.0" width="338.8" height="21" rx="4" fill="#FECACA"/>
+  <rect x="276.0" y="353.0" width="144.5" height="21" rx="4" fill="#DC2626"/>
+  <text x="623.8" y="367.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#991B1B">6.57y / 15.4y</text>
+  <rect x="709.8" y="355.0" width="56" height="17" rx="8.5" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1"/>
+  <text x="737.8" y="366.8" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#991B1B">P-model</text>
+  <text x="264.0" y="402.0" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.8" font-weight="600" fill="#0F172A">RGW &amp; Classic OSD Peering</text>
+  <text x="264.0" y="415.5" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#64748B">(n = 16 · mature RGW + peering)</text>
+  <rect x="276.0" y="393.0" width="321.0" height="21" rx="4" fill="#FECACA"/>
+  <rect x="276.0" y="393.0" width="147.2" height="21" rx="4" fill="#DC2626"/>
+  <text x="606.0" y="407.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#991B1B">6.69y / 14.6y</text>
+  <rect x="692.0" y="395.0" width="56" height="17" rx="8.5" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1"/>
+  <text x="720.0" y="406.8" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#991B1B">P-model</text>
+  <text x="264.0" y="442.0" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.8" font-weight="600" fill="#0F172A">Messenger v2 (msgr_v2)</text>
+  <text x="264.0" y="455.5" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#64748B">(n = 24 · msgr2 introduced in 2019)</text>
+  <rect x="276.0" y="433.0" width="185.7" height="21" rx="4" fill="#FECACA"/>
+  <rect x="276.0" y="433.0" width="165.0" height="21" rx="4" fill="#DC2626"/>
+  <text x="470.7" y="447.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#991B1B">7.50y / 8.4y</text>
+  <rect x="556.7" y="435.0" width="56" height="17" rx="8.5" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1"/>
+  <text x="584.7" y="446.8" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#991B1B">P-model</text>
+  <text x="264.0" y="482.0" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.8" font-weight="600" fill="#0F172A">RBD (librbd / cls_rbd)</text>
+  <text x="264.0" y="495.5" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#64748B">(n = 28 · #84711–#84738)</text>
+  <rect x="276.0" y="473.0" width="315.5" height="21" rx="4" fill="#FCA5A5"/>
+  <rect x="276.0" y="473.0" width="174.9" height="21" rx="4" fill="#991B1B"/>
+  <text x="600.5" y="487.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#7F1D1D">7.95y / 14.3y</text>
+  <rect x="686.5" y="475.0" width="56" height="17" rx="8.5" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1"/>
+  <text x="714.5" y="486.8" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#7F1D1D">P-model</text>
+  <text x="28" y="547.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#64748B">Closed bugs: Redmine Bug fixes across 2022–2026 (up to 16/yr per subsystem; balanced git-blame estimator). RGW’s deeper 135-bug census</text>
+  <text x="28" y="561.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#64748B">reached 5.47y all-protocol / 7.25y modeled-domain (max 16.97y w/ AWS Smithy). Younger Crimson OSD trackers (n = 13) have a 2.06y median / 6.1y max.</text>
+</svg>

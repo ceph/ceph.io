@@ -113,19 +113,23 @@ volume-10cc0855-652a-4a9b-baa1-80bc86dc12ac
  2     instance-00000018              running  
   
 
-\[root@rdo /(keystone\_admin)\]# cat disk.xml  
-<disk type='network'>  
- <driver name="qemu" type="raw"/>  
- <source protocol="rbd" name="ceph-volumes/volume-10cc0855-652a-4a9b-baa1-80bc86dc12ac">  
- <host name='192.168.1.38' port='6789'/>  
- <host name='192.168.1.31' port='6789'/>  
- <host name='192.168.1.33' port='6789'/>  
- </source>  
- <target dev="vdf" bus="virtio"/>  
-<auth username='volumes'>  
-<secret type='ceph' uuid='801a42ec-aec1-3ea8-d869-823c2de56b83'/>  
-</auth>  
-</disk>  
+\[root@rdo /(keystone\_admin)\]# cat disk.xml
+
+```
+<disk type='network'>
+ <driver name="qemu" type="raw"/>
+ <source protocol="rbd" name="ceph-volumes/volume-10cc0855-652a-4a9b-baa1-80bc86dc12ac">
+ <host name='192.168.1.38' port='6789'/>
+ <host name='192.168.1.31' port='6789'/>
+ <host name='192.168.1.33' port='6789'/>
+ </source>
+ <target dev="vdf" bus="virtio"/>
+<auth username='volumes'>
+<secret type='ceph' uuid='801a42ec-aec1-3ea8-d869-823c2de56b83'/>
+</auth>
+</disk>
+```
+
 \[root@rdo /(keystone\_admin)\]#
 
 - Things you should know about this file
