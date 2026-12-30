@@ -25,7 +25,7 @@ Yet many production incidents share a familiar opening line:
 
 > *“The dashboard was green.”*
 
-![Ceph Dashboard landing page](images/dashboard-landing-page.webp)
+![Ceph Dashboard landing page](images/dashboard-landing-page.png)
 
 *The Ceph Dashboard landing page: a familiar starting point for many production incidents.*
 
