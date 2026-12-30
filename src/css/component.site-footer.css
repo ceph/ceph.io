@@ -95,6 +95,18 @@
   fill: var(--color-youtube-red);
 }
 
+.site-footer__linkedin:hover svg {
+  fill: var(--color-linkedin-blue);
+}
+
+.site-footer__bluesky:hover svg {
+  fill: var(--color-bluesky-blue);
+}
+
+.site-footer__reddit:hover svg {
+  fill: var(--color-reddit-orange);
+}
+
 @media (--mq-sm) {
   .site-footer__support {
     display: flex;
