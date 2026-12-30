@@ -6,6 +6,8 @@ author: "lenz"
 
 After an intensive 9 month development cycle, the Ceph project is happy to [announce their next stable release](http://ceph.com/releases/v13-2-0-mimic-released/): Ceph 13.2.0 "Mimic" is the first version of Ceph that has been published under the revised release schedule in which a new stable release is published every nine months. Previously, Ceph releases were made available in a six-month cycle, where only every second release was declared "stable" and received bug fixes for a longer period.
 
+_Looking for the current Ceph Dashboard? See the [Ceph Dashboard Overview in Umbrella](/en/news/blog/2026/ceph-dashboard-overview/)._
+
 As usual, Ceph Mimic comes with a long list of enhancements and improvements as well as several new features. Please consult the [release notes](http://docs.ceph.com/docs/master/releases/mimic/) for an exhaustive list!
 
 Having worked on this project with my team pretty much full-time for the past six months, it's probably not surprising that my personal highlight of the Mimic release is the new Ceph Manager Dashboard, aka "Dashboard v2".
