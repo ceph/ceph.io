@@ -24,15 +24,13 @@ function expandPaginatedItems(item) {
   const { pagination: _pagination, ...dataWithoutPagination } = item.data;
 
   return pagination.pages.map((page, index) => {
-    const isPageObject = page && !Array.isArray(page);
-    const url = (isPageObject && page.url) || pagination.hrefs[index];
-    const date = (isPageObject && page.date) || item.date;
+    const url = pagination.hrefs[index];
     const translationKey =
       url === item.url ? item.data.translationKey : getTranslationKey(url);
 
     return {
       url,
-      date,
+      date: item.date,
       data: {
         ...dataWithoutPagination,
         translationKey,
