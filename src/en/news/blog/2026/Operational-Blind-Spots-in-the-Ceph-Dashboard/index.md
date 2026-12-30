@@ -1,9 +1,8 @@
 ---
 title: "When Green Lies: Operational Blind Spots in the Ceph Dashboard"
-date: "2026-02-10"
+date: "2026-12-30"
 author: "Aasaf Rehman, Anthony D'Atri"
 categories: "operations"
-image: "images/dashboard-blindspots-cover.png"
 tags:
   - "ceph"
   - "dashboard"
@@ -16,9 +15,9 @@ tags:
 
 ## Introduction
 
-The Ceph Dashboard has become the default operational interface for most modern
+The Ceph Dashboard has become the default operational interface for modern
 Ceph clusters. With cephadm-managed deployments, OAuth 2.0 authentication,
-integrated Prometheus and Grafana access, and multi-cluster visibility, the
+integrated Prometheus and Grafana observability, and multi-cluster visibility, the
 dashboard is often the *first—and sometimes only—tool* operators consult to
 assess cluster health.
 
@@ -26,15 +25,14 @@ Yet many production incidents share a familiar opening line:
 
 > *“The dashboard was green.”*
 
-![Ceph Dashboard Overview](images\dashboard-landing-page.webp)
+![Ceph Dashboard landing page](images/dashboard-landing-page.webp)
 
-*The Ceph Dashboard presenting a healthy cluster view — a familiar starting point for many production incidents.*
+*The Ceph Dashboard landing page: a familiar starting point for many production incidents.*
 
 
 
 This blog explains why a green dashboard does **not** guarantee a healthy or
-operationally safe Ceph cluster. Focusing on **active releases in 2026 —
-Squid (19.x) and Tentacle (20.x)** — we examine persistent dashboard blind spots,
+operationally safe Ceph cluster. Focusing on Squid (19.x) and Tentacle (20.x), we examine persistent dashboard blind spots,
 why they exist, and when operators must rely on CLI tools, logs, and metrics
 instead of trusting the UI.
 
@@ -42,12 +40,12 @@ instead of trusting the UI.
 
 ## The Role of the Ceph Dashboard
 
-The Ceph Dashboard is implemented as a `ceph-mgr` module. It does not generate
+The Ceph Dashboard is implemented as a Ceph Manager module. It does not generate
 cluster state; instead, it aggregates and summarizes information from:
 
-- MONs (maps, quorum, health checks)
+- Monitors (maps, quorum, health checks)
 - OSDs (PG state, utilization, performance)
-- MGR modules (orchestration, alerts)
+- Manager modules (orchestration, alerts)
 - Prometheus exporters
 - RGW, CephFS, and RBD subsystems
 
@@ -57,7 +55,7 @@ This design optimizes for:
 - Reduced cognitive overhead  
 - Centralized access  
 
-However, aggregation always trades **fidelity for clarity**. As clusters scale
+However, aggregation often trades **fidelity for clarity**. As clusters scale
 and workloads diversify, this trade-off becomes increasingly visible.
 
 
@@ -65,8 +63,6 @@ and workloads diversify, this trade-off becomes increasingly visible.
 
 ## Blind Spot #1: `HEALTH_OK` Does Not Mean Operationally Safe
 
-![alt text](images/bspot1.png)
-*The dashboard reporting a HEALTH_OK state. Summary-level indicators can hide PG instability, localized latency issues, and recovery pressure that only become visible through deeper inspection.*
 
 
 
@@ -76,11 +72,14 @@ failure.
 Examples observed in production include:
 
 - Placement groups flapping between states
-- Recovery or backfill throttled by scheduler limits
+- Recovery or backfill slowed by scheduler limits (by design, but it lengthens the
+  window of reduced redundancy)
 - Pools nearing critical fullness but averaged out at cluster level
 - Latency spikes that never cross alert thresholds
 
-The health system evaluates **current violations**, not **risk trends**.
+The health system evaluates **current violations**, not **risk trends**. Alert
+thresholds are a choice: if you want earlier warning, lower them in the alerting
+rules.
 
 ### What the Dashboard Shows
 - Overall health state
@@ -101,21 +100,19 @@ ceph osd perf
 ```
 ## Blind Spot #2: Upgrade-Time Illusions
 
-![!\[alt text\](images/multi-segment-monitoring.svg)](images/api-status-dashboard.png)
-
-Tentacle introduces several significant improvements:
+The Ceph Tentacle release introduces several significant improvements:
 
 - **mgmt-gateway** for highly available dashboard and monitoring access
 - **Centralized TLS management** via `certmgr`
 - **OAuth-protected access** to observability services
 
-During upgrades, however, clusters often exist in a **hybrid state**:
+During upgrades, however, clusters exist in a **hybrid state**:
 
 - New backend behavior
-- Old MGR assumptions
+- Old Manager assumptions
 - Mixed daemon versions
 
-In this phase, the dashboard may:
+In this phase, the Ceph Dashboard may:
 
 - Report normal health while features are inactive
 - Lag behind actual daemon versions
@@ -132,8 +129,8 @@ ceph -s
 ```
 ## Blind Spot #3: Aggregation Masks Localized Failures
 
-![alt text](images/spot3.png)
-*Cluster topology and CRUSH hierarchies show how failures often begin at the rack, host, or pool level—long before aggregated health indicators change.*
+![Ceph clients, Monitors, and OSDs spread across storage nodes](images/spot3.png)
+*Clients, Monitors, and OSDs spread across storage nodes. Failures often begin at one host, rack, or pool, long before aggregated health indicators change.*
 
 
 
@@ -162,7 +159,7 @@ ceph osd pool availability-status
 
 ## Blind Spot #4: Monitoring Without Diagnosis
 
-With Tentacle, **Prometheus, Grafana, and Alertmanager** are fronted by the
+With Tentacle, Prometheus, Grafana, and Alertmanager are fronted by the
 `mgmt-gateway`, improving access, availability, and security.
 
 Monitoring answers **“what is wrong”**, but rarely **“why it is wrong.”**
@@ -182,7 +179,8 @@ It does **not**:
 
 ### Incident response still depends on
 
-- Logs in `/var/log/ceph`
+- Daemon logs: journald under cephadm (`cephadm logs --name <daemon>`), or
+  `/var/log/ceph` when `log_to_file` is set
 - Time-correlated CLI output
 - Operator experience
 
@@ -192,7 +190,7 @@ Monitoring provides **symptoms**; diagnosis still requires investigation.
 
 ## Blind Spot #5: Scheduler and Throttling Behavior
 
-Ceph’s **mClock scheduler** dynamically balances resources between:
+Ceph’s mClock scheduler dynamically balances resources between:
 
 - Client IO
 - Recovery operations
@@ -208,14 +206,14 @@ The dashboard provides high-level utilization graphs but rarely exposes:
 ### CLI inspection is required
 
 ```bash
-ceph config show osd.*
+ceph config show osd.<id>
 ceph osd dump
-ceph tell osd.* perf dump
+ceph tell osd.<id> perf dump
 ```
 
 ## Blind Spot #6: Security Context Is Abstracted Away
 
-![alt text](images/image.png)
+![Authentication and authorization flow through SSO, an identity provider, and RGW STS](images/sts-auth-flow.png)
 *Authentication and authorization decisions span multiple identity and policy layers. The dashboard abstracts these paths, making access failures difficult to diagnose visually.*
 
 With **IAM accounts**, **STS**, **OAuth**, and **RBAC**, Ceph security has matured —
@@ -262,9 +260,9 @@ It is **not** a forensic or diagnostic tool.
 
 ## Conclusion
 
-The Ceph Dashboard in Tentacle is powerful, polished, and indispensable.
+The Ceph Dashboard is powerful, polished, and indispensable.
 
-But no UI — regardless of sophistication — can fully represent the complexity
+But no UI, regardless of sophistication, can fully represent the complexity
 of a distributed storage system.
 
 **Green does not mean safe.**  
