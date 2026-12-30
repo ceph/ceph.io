@@ -1,7 +1,7 @@
 ---
 title: "When Green Lies: Operational Blind Spots in the Ceph Dashboard"
 date: "2026-02-10"
-author: "Aasaf Rehman"
+author: "Aasaf Rehman, Anthony D'Atri"
 categories: "operations"
 image: "images/dashboard-blindspots-cover.png"
 tags:
