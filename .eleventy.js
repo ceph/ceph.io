@@ -20,6 +20,7 @@ module.exports = function (eleventyConfig) {
 
   // Filters
   const filtersDir = `./src/_11ty/filters`;
+  eleventyConfig.addFilter('buildImageSrc', require(`${filtersDir}/htmlSafety.js`).buildImageSrc);
   eleventyConfig.addFilter('chunkByYear', require(`${filtersDir}/chunkByYear.js`));
   eleventyConfig.addFilter('cleanCardContent', require(`${filtersDir}/cleanCardContent.js`));
   eleventyConfig.addFilter('cleanSearchRaw', require(`${filtersDir}/cleanSearchRaw.js`));

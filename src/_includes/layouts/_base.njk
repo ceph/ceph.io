@@ -88,18 +88,20 @@
     {% endif %}
 
     {# Social meta #}
+    {% set metaImage = (page.url | buildImageSrc(image)) if image else '' %}
+    {% set metaImageUrl = ('https://ceph.io' + metaImage) if metaImage else 'https://ceph.io/assets/favicons/logo-meta-share.png' %}
     <meta property="og:locale" content="{{ locale }}">
     <meta property="og:title" content="{% if title %}{{ title }} - {% endif %}{{ site.title }}"/>
     <meta property="og:url" content="{{ site.url }}{{ page.url }}"/>
     <meta property="og:type" content="website"/>
-    <meta property="og:image" content="{% if image %}https://ceph.io{{ image }}{% else %}https://ceph.io/assets/favicons/logo-meta-share.png{% endif %}"/>
+    <meta property="og:image" content="{{ metaImageUrl }}"/>
     <meta property="og:site_name" content="{{ site.title }}">
 
-    <meta name="twitter:card" content="{% if image %}summary_large_image{% else %}summary{% endif %}"/>
+    <meta name="twitter:card" content="{% if metaImage %}summary_large_image{% else %}summary{% endif %}"/>
     <meta name="twitter:site" content="@{{ social.twitter }}"/>
     <meta name="twitter:title" content="{% if title %}{{ title }} - {% endif %}{{ site.title }}"/>
     <meta name="twitter:url" content="{{ site.url }}{{ page.url }}"/>
-    <meta name="twitter:image" content="{% if image %}https://ceph.io{{ image }}{% else %}https://ceph.io/assets/favicons/logo-meta-share.png{% endif %}"/>
+    <meta name="twitter:image" content="{{ metaImageUrl }}"/>
 
     <!-- Matomo -->
     <script>
