@@ -1,7 +1,48 @@
 // returns the pages of a collection with their language variants
 
+function getTranslationKey(url) {
+  if (typeof url !== 'string') {
+    return undefined;
+  }
+
+  const secondSlashIndex = url.indexOf('/', 2);
+  return secondSlashIndex === -1 ? url : url.substring(secondSlashIndex);
+}
+
+function expandPaginatedItems(item) {
+  const pagination = item && item.data && item.data.pagination;
+  if (
+    !pagination ||
+    !Array.isArray(pagination.pages) ||
+    !Array.isArray(pagination.hrefs)
+  ) {
+    return [item];
+  }
+
+  // Strip `pagination` so eleventy-plugin-sitemap does not re-expand these
+  // items after hreflang links have been computed for each page URL.
+  const { pagination: _pagination, ...dataWithoutPagination } = item.data;
+
+  return pagination.pages.map((page, index) => {
+    const url = pagination.hrefs[index];
+    const translationKey =
+      url === item.url ? item.data.translationKey : getTranslationKey(url);
+
+    return {
+      url,
+      date: item.date,
+      data: {
+        ...dataWithoutPagination,
+        translationKey,
+      },
+    };
+  });
+}
+
 module.exports = function (collection) {
-  return collection.map((item, index, all) => {
+  const expanded = collection.flatMap(expandPaginatedItems);
+
+  return expanded.map((item, index, all) => {
     return {
       url: item.url,
       date: item.date,
@@ -14,7 +55,10 @@ module.exports = function (collection) {
             // This assumes that all translated items that belong together
             // have the same `translationKey` value in the front matter.
             .filter(other => {
-              return other.data.translationKey === item.data.translationKey;
+              return (
+                item.data.translationKey !== undefined &&
+                other.data.translationKey === item.data.translationKey
+              );
             })
 
             // Map each translation into an alternate link. See https://github.com/ekalinin/sitemap.js/blob/master/api.md#ILinkItem
