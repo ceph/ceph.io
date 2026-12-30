@@ -31,12 +31,12 @@ jobs:
     if: github.repository == 'ceph/ceph.io'
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           # Empty on pull requests from forks; checkout then uses GITHUB_TOKEN
           ssh-key: ${{ secrets.RELEASE_ETA_DEPLOY_KEY }}
       # The estimator lives in ceph/release-eta; only its output is kept here.
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           repository: ceph/release-eta
           ref: main
