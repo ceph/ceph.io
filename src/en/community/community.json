@@ -1,6 +1,12 @@
 {
   "tech_talks": [
     {
+      "date": "2027-01-27",
+      "title": "Croit FlashStore OSD: Rethinking Ceph Storage for NVMe",
+      "presenter": "Martin Verges, Igor Fedotov, and Md Mahamudur Rahaman Sajib",
+      "url": "https://app.lfx.dev/meetings/93305807738?password=aa906f2b-894b-4be1-87ca-45b88cc8704e"
+    },
+    {
       "date": "2026-10-19",
       "title": "OIDC Web Identity for Ceph RGW",
       "presenter": "Tadas Sutkaitis, DevOps Engineer, VEXXHOST Inc.",
