@@ -17,7 +17,7 @@
       })(document.documentElement);
     </script>
 
-    <title>Ceph.io — {{ title }}</title>
+    <title>{% if title %}{{ title }} - {% endif %}{{ site.title }}</title>
     <meta name="description" content="{{ meta.description }}" />
 
     {% for lang in locales -%}
