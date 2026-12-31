@@ -30,9 +30,9 @@
 }
 
 .social-shares__twitter:hover svg g {
-  fill: var(--color-twitter-blue);
+  fill: var(--color-black);
 }
 
 .social-shares__twitter:hover svg circle {
-  stroke: var(--color-twitter-blue);
+  stroke: var(--color-black);
 }

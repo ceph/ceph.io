@@ -88,7 +88,7 @@
 }
 
 .site-footer__twitter:hover svg {
-  fill: var(--color-twitter-blue);
+  fill: var(--color-white);
 }
 
 .site-footer__youtube:hover svg {
