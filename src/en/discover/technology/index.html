@@ -47,7 +47,7 @@ overlaySubMenu: true
       Store). By manipulating all storage as objects within RADOS, Ceph is able to easily distribute data throughout a cluster, even for
       block and file storage types.
     </p>
-    <p class="color-white mb-0 standout">
+    <p class="mb-0 standout">
       Ceph's core architecture achieves this by layering RGW (RADOS Gateway), RBD (RADOS Block Device) and CephFS (a POSIX-compliant file
       system) atop RADOS, along with a set of application libraries in the form of LIBRADOS for direct application connectivity.
     </p>
@@ -170,9 +170,9 @@ overlaySubMenu: true
   <div class="grid lg:grid--cols-2 grid--gap-14 lg:grid--gap-28">
     <div>
       <p class="standout">
-        The Ceph File System (CephFS) is a robust, fully-featured POSIX-compliant distributed filesystem as a service with snapshots,
+        The Ceph File System (CephFS) is a robust, fully-featured POSIX-compliant distributed file system as a service with snapshots,
         quotas, and multi-cluster mirroring capabilities. CephFS files are striped across objects stored by Ceph for extreme scale and
-        performance. Linux systems can mount CephFS filesystems natively, via a FUSE-based client, or via an NFSv4 gateway.
+        performance. Linux systems can mount CephFS file systems natively, via a FUSE-based client, or via an NFSv4 gateway.
       </p>
       <div class="grid sm:grid--cols-3">
         <div class="relative">
@@ -203,11 +203,11 @@ overlaySubMenu: true
       </ul>
       <h3 class="h3">Export to NFS</h3>
       <p class="p">
-        CephFS namespaces can be exported over NFS protocol using the NFS-Ganesha NFS server. It's possible to run multiple NFS with RGW,
-        exporting the same or different resources from the cluster.
+        CephFS namespaces can be exported over the NFS protocol using the NFS-Ganesha NFS server. It's possible to run multiple NFS with
+        RGW, exporting the same or different resources from the cluster.
       </p>
       <ul class="mb-0 ul">
-        <li><a class="a" href="https://docs.ceph.com/en/latest/cephfs/nfs/">More on CephFS and NFS.</a></li>
+        <li><a class="a" href="https://docs.ceph.com/en/latest/cephfs/nfs/">More on CephFS and NFS</a></li>
         <li><a class="a" href="https://docs.ceph.com/en/latest/radosgw/nfs/">NFS and RGW</a></li>
       </ul>
     </div>
@@ -230,18 +230,18 @@ overlaySubMenu: true
     <div>
       <h2 class="h3" id="rados">Reliable Autonomic Distributed Object Store (RADOS)</h2>
       <p class="p">
-        RADOS (Reliable Autonomic Distributed Object Store) seeks to leverage device intelligence to distribute the complexity surrounding
-        consistent data access, redundant storage, failure detection, and failure recovery in clusters consisting of many thousands of
-        storage devices. RADOS is designed for storage systems at the petabyte scale: such systems are necessarily dynamic as they
-        incrementally grow and contract with the deployment of new storage and the decommissioning of old devices. RADOS ensures that there
-        is a consistent view of the data distribution while maintaining consistent read and write access to data objects.
+        RADOS seeks to leverage device intelligence to distribute the complexity surrounding consistent data access, redundant storage,
+        failure detection, and failure recovery in clusters consisting of many thousands of storage devices. RADOS is designed for storage
+        systems at the petabyte scale: such systems are necessarily dynamic as they incrementally grow and contract with the deployment of
+        new storage and the decommissioning of old devices. RADOS ensures that there is a consistent view of the data distribution while
+        maintaining consistent read and write access to data objects.
       </p>
       <ul class="mb-0 ul">
         <li>
           <a class="a" href="https://docs.ceph.com/en/latest/rados/">RADOS documentation (docs.ceph.com)</a>
         </li>
         <li>
-          <a class="a" href="https://ceph.com/assets/pdfs/weil-rados-pdsw07.pdf"
+          <a class="a" href="https://ceph.io/assets/pdfs/weil-rados-pdsw07.pdf"
             >RADOS: A Scalable, Reliable Storage Service for Petabyte-scale Storage Clusters (academic paper)</a
           >
         </li>
@@ -258,8 +258,8 @@ overlaySubMenu: true
         <img class="mb-4 w-12" src="/assets/svgs/icon-benefits-blue-red.svg" alt="" />
         <h3 class="h3">Benefits</h3>
         <p class="p">
-          Ceph can be relied upon for reliable data backups, flexible storage options and rapid scalability. With Ceph, your organization
-          can boost its data-driven decision making, minimize storage costs, and build durable, resilient clusters.
+          Ceph can be relied upon for data backups, flexible storage options and rapid scalability. With Ceph, your organization can boost
+          its data-driven decision making, minimize storage costs, and build durable, resilient clusters.
         </p>
         <a class="a link-cover link-cover--shadow" href="/{{ locale }}/discover/benefits/">Learn more about the benefits of Ceph</a>
       </li>
