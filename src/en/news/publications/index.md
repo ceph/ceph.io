@@ -119,7 +119,7 @@ Following the original publication on Ceph, the PhD thesis by Sage Weil, a varie
   - Proceedings of the 13th International Symposium on Modeling, Analysis, and Simulation of Computer and Telecommunication Systems (MASCOTS ’05)
   - September 2005
 
-- [Impact of Failure on Interconnection Networks in Large Storage Systems](https://www.cse.scu.edu/~tschwarz/Papers/msst05-net.pdf)
+- [Impact of Failure on Interconnection Networks in Large Storage Systems](https://web.archive.org/web/20170706071416/http://www.cse.scu.edu/~tschwarz/Papers/msst05-net.pdf)
   - Qin Xin, Ethan L. Miller, Thomas Schwarz, Darrell D. E. Long
   - Proceedings of the 22nd IEEE / 13th NASA Goddard Conference on Mass Storage Systems and Technologies
   - April 2005
@@ -144,7 +144,7 @@ Following the original publication on Ceph, the PhD thesis by Sage Weil, a varie
   - Proceedings of the 18th International Parallel & Distributed Processing Symposium (IPDPS 2004)
   - April 2004
 
-This is a partial selection. A complete list of publications for the project is available on the [SSRC Ceph project web site](http://ssrc.cse.ucsc.edu/proj/ceph.html).
+This is a partial selection. A complete list of publications for the project is available on the [SSRC Ceph project web site](https://web.archive.org/web/20190716132034/https://www.ssrc.ucsc.edu/proj/ceph.html).
 
 ---
 

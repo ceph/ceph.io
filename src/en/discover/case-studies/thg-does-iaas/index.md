@@ -20,4 +20,4 @@ As the organization is experiencing exponential growth, THG requires 24x7x365 re
 
 ## For incredible resilience, availability, and efficiency, THG chose Ceph
 
-Download [How Ceph and SoftIron’s HyperDrive Power THG’s eCommerce IaaS & Hosting Products](http://bit.ly/SoftIronForECommerce) for all the details.
+Download [How Ceph and SoftIron’s HyperDrive Power THG’s eCommerce IaaS & Hosting Products](https://web.archive.org/web/20210918114228/https://engage.softiron.com/asset/114:thg-case-study-2021) for all the details.

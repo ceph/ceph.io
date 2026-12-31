@@ -18,4 +18,4 @@ Traditional HPC workloads are typically massively parallelized on many nodes whi
 
 ## Remove performance bottlenecks and optimize for complete storage efficiency with Ceph, OpenStack and SoftIron HyperDrive
 
-Download [Virtualizing HPC at University of Kentucky Meets the Needs of a New Generation of Researchers](http://bit.ly/UniversityOfKentucky) for the details of University of Kentucky's approach.
+The full case study, "Virtualizing HPC at University of Kentucky Meets the Needs of a New Generation of Researchers", is no longer available for download.
