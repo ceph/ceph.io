@@ -22,4 +22,4 @@ And, because OpenStack deployments vary drastically as business and application 
 
 ## So, where to begin?
 
-Download the “[Ceph for OpenStack](http://bit.ly/Ceph_for_Openstack)” use case here and discover why they’re the perfect match, and how to tailor your architecture to meet the needs of your organization.
+Download the “[Ceph for OpenStack](https://web.archive.org/web/20210712172314/https://engage.softiron.com/asset/37:openstack-use-case)” use case here and discover why they’re the perfect match, and how to tailor your architecture to meet the needs of your organization.

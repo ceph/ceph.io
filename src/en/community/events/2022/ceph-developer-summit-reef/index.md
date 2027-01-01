@@ -13,4 +13,3 @@ schedule is broken up into different days to cover various projects in Ceph.
 Please add your topic to the etherpad schedule.
 
 <a class="button" href="https://pad.ceph.com/p/cds-reef" rel="noreferrer noopener" target="_blank">Schedule</a>
-<a class="button" href="https://bluejeans.com/908675367/" rel="noreferrer noopener" target="_blank">Meeting Link</a>

@@ -23,4 +23,4 @@ Having already established a Ceph software-defined storage architecture in 2012,
 
 > “We chose open source Ceph as a foundational building block for our needs early on because of its innate power and capability. Ceph’s virtually infinite scalable nature combined with an uncompromising feature set made it a natural fit for our company, which provides world-class services in a highly competitive, mission-critical environment." **- Derrin Rummelt, Executive Vice President of Engineering at US Signal.**
 
-Download the full case study: [Leading Services Provider, US Signal, Achieves Scale & Efficiency with Ceph + SoftIron HyperDrive (PDF)](https://bit.ly/USSignalSelectsSoftIron).
+Download the full case study: [Leading Services Provider, US Signal, Achieves Scale & Efficiency with Ceph + SoftIron HyperDrive (PDF)](https://web.archive.org/web/20210916122313/https://engage.softiron.com/asset/135:us-signal-case-study).

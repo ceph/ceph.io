@@ -16,4 +16,4 @@ Sausage Cloud is a public-facing infrastructure-as-a-service (IaaS) cloud platfo
 
 ## How Sausage Cloud met their needs for power-efficient, dense storage on a shoestring budget
 
-Download the “[Sausage Cloud case study](https://bit.ly/SoftIronForIaaS)” to see how Ceph and SoftIron's HyperDrive met Sausage Cloud's needs.
+Download the “[Sausage Cloud case study](https://web.archive.org/web/20201101054607/https://engage.softiron.com/asset/102:case-study-sausage-cloud)” to see how Ceph and SoftIron's HyperDrive met Sausage Cloud's needs.

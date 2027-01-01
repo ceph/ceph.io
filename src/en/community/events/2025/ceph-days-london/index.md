@@ -158,7 +158,7 @@ Ceph support for the ARM architecture has been fragmentary, with limited investm
 Join us for a review of what has been done so far, what remains to be achieved for parity with x86, and an open discussion of the state of the art and the challenges that remain ahead. We bring interesting announcements, and we are interested in feedback — what would you use Ceph on ARM for?
 <a href="/assets/pdfs/events/2025/ceph-day-london/10 The Next Tentacle.pdf">slides</a>
    </td>
-   <td><center><strong><img src="/assets/bitmaps/events/2025/ceph-days-london/Federico Mugshot.jpg" width="400" />Federico Lucifredi (IBM)
+   <td><center><strong><img src="/assets/bitmaps/events/2026/cephdayslondon/Federico.jpg" width="400" />Federico Lucifredi (IBM)
    <br>
    <img src="/assets/bitmaps/events/2025/ceph-days-london/Peter Pouliot.jpeg" width="400" />Peter Pouliot (Ampere)</strong></center>
    </td>

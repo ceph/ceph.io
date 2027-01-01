@@ -25,4 +25,4 @@ management issues specific to edge deployments, as well as sensitive, mission cr
 
 ## Answering the need for performance, power, space, and security
 
-Read the full case study at [United States Air Force Leverages the Power of HyperDrive® for Critical Data Analysis of Aircraft](http://bit.ly/SoftIronUSAF).
+Read the full case study at [United States Air Force Leverages the Power of HyperDrive® for Critical Data Analysis of Aircraft](https://web.archive.org/web/20210420123638/https://engage.softiron.com/asset/119:usaf-case-study).
