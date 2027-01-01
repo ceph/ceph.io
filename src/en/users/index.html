@@ -3,6 +3,8 @@ title: Users
 layout: hub-users
 order: 2
 overlaySubMenu: true
+meta:
+  description: 'Learn about Ceph for users: getting started, documentation, release schedule, cloud-native deployments, telemetry, and community resources.'
 ---
 
 <h1 class="visually-hidden">{{ title }}</h1>
@@ -10,7 +12,7 @@ overlaySubMenu: true
 <section class="pt-0 section section--full">
   <div class="py-32 lg:py-56 relative">
     <div class="absolute aspect-ratio aspect-ratio--cover h-full left-0 tint tint--multiply tint--royal-8 top-0 w-full">
-      <img alt="" class="absolute h-full left-0 top-0 w-full" loading="lazy" src="/assets/bitmaps/photo-coral-05.jpg" />
+      <img alt="" class="absolute h-full left-0 top-0 w-full" fetchpriority="high" src="/assets/bitmaps/photo-coral-05.jpg" />
     </div>
     <div class="wrapper">
       <div class="color-white max-w-224 mx-auto relative text-center z-1">
@@ -24,7 +26,7 @@ overlaySubMenu: true
       <div>
         <p class="standout">
           The Ceph Foundation upholds the belief that every storage challenge can find its resolution through the power and versatility of
-          open-source software.
+          open source software.
         </p>
         <a class="button" href="https://docs.ceph.com/en/latest/start/">Getting started with Ceph</a>
         <a class="a block mt-4" href="/{{ locale }}/users/faq/">Frequently asked questions</a>
@@ -32,7 +34,7 @@ overlaySubMenu: true
       <div class="bg-grey-300 p-5 rounded-2">
         <h3 class="h3">Telemetry</h3>
         <p class="p">
-          The telemetry module (if enabled by the cluster administrator) sends anonymous data about the cluster back to the Ceph developers
+          The telemetry module (if enabled by the cluster administrator) sends anonymized data about the cluster back to the Ceph developers
           to understand how Ceph is used and to understand the problems that users might experience.
         </p>
         <p class="p">
@@ -49,7 +51,7 @@ overlaySubMenu: true
 <section class="bg-grey-300 section section--full">
   <div class="wrapper">
     <h2 class="h2 mb-12 lg:mb-16 text-center">Dive into Ceph</h2>
-    <ul class="grid md:grid--cols-2 list-none m-0 p-0">
+    <ul class="grid lg:grid--cols-2 list-none m-0 p-0">
       <li class="bg-white border-grey-500 border-px border-solid relative rounded-2">
         <div class="grid grid--gap-0 md-to-lg:grid--cols-2 overflow-hidden rounded-2">
           <div class="aspect-ratio aspect-ratio--16x9 aspect-ratio--cover md-to-lg:h-full tint tint--black-4">
@@ -95,7 +97,7 @@ overlaySubMenu: true
               If you use Ceph, you can contribute in a variety of ways. Log user problems directly with our live issue tracker or join in on
               the Ceph Developer Monthly call to stay updated and discuss ideas with the community.
             </p>
-            <p class="p">However you get involved, with whatever skills you present, Ceph would be glad to have you.</p>
+            <p class="p">However you get involved, with whatever skills you bring, Ceph would be glad to have you.</p>
             <a class="a link-cover link-cover--shadow" href="/{{ locale }}/developers/contribute/">Contribute</a>
           </div>
         </div>
