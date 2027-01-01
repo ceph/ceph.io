@@ -2,6 +2,8 @@
 title: Why Ceph
 order: 6
 overlaySubMenu: true
+meta:
+  description: 'Why Ceph: one open source storage platform for object, block, and file storage, with no lock-in, no license fees, and no limits on hardware or scale.'
 ---
 
 {% set caseStudyLocaleTag = locale + '-case-study' %} {% set recentCaseStudies = collections[caseStudyLocaleTag] | reverse | getItems(6) %}
@@ -81,7 +83,7 @@ overlaySubMenu: true
 
 <section class="pt-0 section">
   <h2 class="h2 mb-12 lg:mb-16" id="unified">One unified platform</h2>
-  <div class="grid lg:grid--cols-2 grid--gap-14 lg:grid--gap-28">
+  <div class="max-w-192">
     <div>
       <p class="standout">
         Most storage estates grow into three separate systems: one for object storage, one for block, one for file, each with its own
@@ -107,7 +109,7 @@ overlaySubMenu: true
         <h3 class="h3">Vs. proprietary storage</h3>
         <p class="p">
           Proprietary arrays couple your data to one vendor's hardware, one license, and one support contract. Ceph delivers the same
-          enterprise capabilities, replication, erasure coding, snapshots, and self-healing, as open source software on hardware you choose.
+          enterprise capabilities (replication, erasure coding, snapshots, and self-healing) as open source software on hardware you choose.
         </p>
         <a class="a link-cover link-cover--shadow" href="/{{ locale }}/discover/benefits/">Explore the benefits</a>
       </li>
@@ -116,7 +118,7 @@ overlaySubMenu: true
         <h3 class="h3">Vs. cloud-only storage</h3>
         <p class="p">
           Public cloud storage is convenient until the bill, the egress fees, or the compliance rules arrive. Ceph runs wherever you need
-          it: on premises, in a private cloud, at the edge, or alongside public cloud, with your data on your hardware.
+          it: on-premises, in a private cloud, at the edge, or alongside public cloud, with your data on your hardware.
         </p>
         <a class="a link-cover link-cover--shadow" href="/{{ locale }}/discover/use-cases/">See the use cases</a>
       </li>
