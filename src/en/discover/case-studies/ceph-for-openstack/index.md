@@ -8,6 +8,7 @@ sponsor:
 tags:
   - information
   - technology
+  - openstack
 ---
 
 ## The rise of OpenStack

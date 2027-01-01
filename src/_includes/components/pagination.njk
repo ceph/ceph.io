@@ -2,6 +2,7 @@
 {% set numberOfPages = pagination.pages.length %}
 {% set pageNumberIndex = pagination.pageNumber + 1 %}
 
+{% if numberOfPages > 1 %}
 <nav aria-label="Pagination links" class="pagination">
   <a class="button pagination__button pagination__button--prev" data-direction="backwards" href="{{ pagination.href.previous }}" {% if pageNumberIndex === 1 %}aria-disabled="true" aria-hidden="true" tabindex="-1"{% endif %}>
     <img alt="" src="/assets/svgs/icon-chevron-left-white.svg" />
@@ -22,3 +23,4 @@
     <img alt="" src="/assets/svgs/icon-chevron-right-white.svg" />
   </a>
 </nav>
+{% endif %}
