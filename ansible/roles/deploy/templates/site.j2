@@ -26,7 +26,7 @@ server {
 
   location = / {
     rewrite_by_lua '
-      for lang in (ngx.var.http_accept_language .. ","):gmatch("([^,]*),") do
+      for lang in ((ngx.var.http_accept_language or "") .. ","):gmatch("([^,]*),") do
         if string.sub(lang, 0, 2) == "en" then
           ngx.redirect("/en/")
         end
@@ -99,7 +99,7 @@ server {
 
   location = / {
     rewrite_by_lua '
-      for lang in (ngx.var.http_accept_language .. ","):gmatch("([^,]*),") do
+      for lang in ((ngx.var.http_accept_language or "") .. ","):gmatch("([^,]*),") do
         if string.sub(lang, 0, 2) == "en" then
           ngx.redirect("/en/")
         end
