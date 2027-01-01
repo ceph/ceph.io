@@ -2,7 +2,7 @@
 title: " Ceph Object Storage Tiering Enhancements. Part Two"
 
 date: 2024-12-27
-author: Daniel Parkes, Anthony D'Atri (IBM)
+author: Daniel Parkes, Anthony D'Atri
 tags:
   - ceph
   - rgw
@@ -88,7 +88,7 @@ with AWS Glacier semantics, where restored objects’ storage class remains the 
 We are uploading an object called `2gb` to the on-prem Ceph cluster using a
 bucket called `databucket`. In part one of this blog post series, we
 configured `databucket` with a lifecycle policy that will tier/archive data into
-IBM COS after 30 days. Wee set up the AWS CLI client with a profile
+the cloud tier after 30 days. Wee set up the AWS CLI client with a profile
 called `tiering` to interact with Ceph Object Gateway S3 API endpoint.
 
 ```
@@ -174,7 +174,7 @@ placement is the only one with data stored.
 }
 ```
 
-Now that the object has transitioned to our IBM COS Cloud tier let's restore it
+Now that the object has transitioned to our cloud tier let's restore it
 to our Ceph Cluster using the S3 `RestoreObject` API call. In this example,
 we'll request a temporary restore and set the expiration to three days:
 
@@ -192,7 +192,7 @@ An error occurred (RequestTimeout) when calling the GetObject operation (reached
 
 Using the S3 API, we can issue the `HeadObject` call and check the status of
 the `Restore` attribute. In this example, we can see how our restore from
-the IBM COS cloud endpoint to Ceph has finished, as `ongoing request`
+the cloud endpoint to Ceph has finished, as `ongoing request`
 is set to `false`. We have an expiry date for the object, as we used
 the `RestoreObject` call with `--restore-request days=3O`. Other things to check
 from this output: the occupied size of the object on our local Ceph cluster is
@@ -355,6 +355,4 @@ visit [this page](https://docs.ceph.com/en/latest/radosgw/placement)
 
 For a related take on directing data to multiple RGW storage classes,
 view [this presentation](https://www.youtube.com/watch?v=m0Ok5X2I5Ps)
-
-The authors would like to thank IBM for supporting the community by facilitating our time to create these posts.
 
