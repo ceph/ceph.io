@@ -5,7 +5,11 @@ export function searchBlog(index, query) {
   } catch (error) {
     if (error.name !== 'QueryParseError') throw error;
 
-    const terms = query.match(/[\p{L}\p{N}]+/gu) || [];
+    // Lunr indexes words in lowercase, and builder.term() skips the
+    // lowercasing that its query parser does, so do it here.
+    const terms = (query.match(/[\p{L}\p{N}]+/gu) || []).map(term =>
+      term.toLowerCase()
+    );
     return index.query(builder => {
       terms.forEach(term => builder.term(term));
     });
